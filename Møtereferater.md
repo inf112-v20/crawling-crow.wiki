@@ -5,3 +5,16 @@ Vi begynte på **Obligatorisk Oppgave 1**.
 - Svarte på _Deloppgave_ _1_ og _2_.
 
 # Møtereferat gruppetime 05.02.20 - uke 6
+- Diskuterte prosjektmetodikk og ble enig om elementer av XP
+- Ble enig om å bruke norsk på user stories, akseptansekrav og arbeidsoppgaver/issues (beskrivelse). Engelsk som overskrift i issues og engelsk på tester og koding.
+- Ett planleggingsmøte minst en gang i uken. Felles gruppetime. 
+- Kodemøte eventuelt mer planlegging hvis det trengs. 
+- Arbeidsfordeling - alle plukker fra Issues.
+- Bruker slack og wiki på git som dumping av dokumenter og bilder osv. 
+- Være aktiv på slack, tommel opp hvis du har sett noe. 
+
+# Møtereferat gruppetime 12.02.20 - uke 7
+
+# Møtereferat gruppetime 19.02.20 - uke 8
+
+# Møtereferat gruppetime 26.02.20 - uke 9
