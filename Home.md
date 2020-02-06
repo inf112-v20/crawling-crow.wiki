@@ -2,7 +2,7 @@ Velkommen til Crawling Crow wiki!
 
 Her kommer det til å stå litt generell informasjon.
 
-## Regler
+## Retningslinjer
 ### Issues
 #### Tittel
 Den skal være engelsk.
