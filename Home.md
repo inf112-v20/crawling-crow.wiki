@@ -3,10 +3,12 @@ Velkommen til Crawling Crow wiki!
 Her kommer det til å stå litt generell informasjon.
 
 ## Co-authored-by
+`
 Co-authored-by: thomashusebo <thomas.husebo.90@gmail.com>
 Co-authored-by: buzzhead <sigmundvolden@gmail.com>
 Co-authored-by: puj009 <puj009@uib.no>
 Co-authored-by: ljo071 <lise.johansen@student.uib.no>
+`
 
 ## Retningslinjer
 ### Issues
