@@ -7,7 +7,7 @@ Her kommer det til å stå litt generell informasjon.
 #### Tittel
 Den skal være engelsk.
 
-### Beskrivelse
+#### Beskrivelse
 Den skal være norsk, slik at vi slipper misforståelser og at evt. diskusjon i issue'en vil/kan være enklere å forstå.
 
 ### User stories
