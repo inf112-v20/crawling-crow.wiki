@@ -6,3 +6,9 @@
 - Position: en tuppel for å vise en posisjon.
 - Refaktorerer equals metode til en mer generisk senere kanskje.
 - Tester at objekt er blitt plassert på board. 
+
+- Fant ut at det vi hadde gjort ikke var helt riktig. 
+- Begynte på libgdx tutorial og lagde brett.
+- Prøver å legge til robot på brett.
+
+
