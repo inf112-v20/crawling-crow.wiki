@@ -1,4 +1,11 @@
 # Agenda 05.02.2020
 - Lage brukerhistorier
 - Lage arbeidsoppgaver
-- Bli ferdig med oblig 1 
+- Bli ferdig med oblig 1
+
+# Agenda 12.02.2020
+- Gå gjennom neste innlevering
+- Spørre om testene
+- Begynne å diskutere det neste vi skal gjøre i spillet
+- Flere brukerhistorier
+- ISSUES!
