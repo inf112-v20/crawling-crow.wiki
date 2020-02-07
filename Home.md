@@ -5,7 +5,7 @@ Her kommer det til å stå litt generell informasjon.
 ## Co-authored-by
 `Co-authored-by: thomashusebo <thomas.husebo.90@gmail.com>`
 
-`Co-authored-by: buzzhead <sigmundvolden@gmail.com>`
+`Co-authored-by: buzzdead <sigmundvolden@gmail.com>`
 
 `Co-authored-by: puj009 <puj009@uib.no>`
 
