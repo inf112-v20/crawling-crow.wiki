@@ -14,6 +14,7 @@ Vi begynte på **Obligatorisk Oppgave 1**.
 - Være aktiv på slack, tommel opp hvis du har sett noe. 
 
 # Møtereferat gruppetime 12.02.20 - uke 7
+_Sol og Lise ikke tilstede_
 
 # Møtereferat gruppetime 19.02.20 - uke 8
 
