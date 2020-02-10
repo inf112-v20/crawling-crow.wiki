@@ -2,6 +2,10 @@ Velkommen til Crawling Crow wiki!
 
 Her kommer det til å stå litt generell informasjon.
 
+## Hurtiglenker
+- [Codacy](https://app.codacy.com/gh/inf112-v20/crawling-crow/dashboard)
+- [TravisCI](https://travis-ci.com/inf112-v20/crawling-crow)
+
 ## Co-authored-by
 Legger til dersom flere har vært med å skrevet koden/det å commit'e.
 ```
