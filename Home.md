@@ -3,15 +3,14 @@ Velkommen til Crawling Crow wiki!
 Her kommer det til å stå litt generell informasjon.
 
 ## Co-authored-by
-`Co-authored-by: thomashusebo <thomas.husebo.90@gmail.com>`
-
-`Co-authored-by: buzzdead <sigmundvolden@gmail.com>`
-
-`Co-authored-by: puj009 <puj009@uib.no>`
-
-`Co-authored-by: ljo071 <lise.johansen@student.uib.no>`
-
-`Co-authored-by: adipid <tim@adipid.no>`
+Legger til dersom flere har vært med å skrevet koden/det å commit'e.
+```
+Co-authored-by: thomashusebo <thomas.husebo.90@gmail.com>
+Co-authored-by: buzzdead <sigmundvolden@gmail.com>
+Co-authored-by: puj009 <puj009@uib.no>
+Co-authored-by: ljo071 <lise.johansen@student.uib.no>
+Co-authored-by: adipid <tim@adipid.no>
+```
 
 ## Retningslinjer
 ### Issues
