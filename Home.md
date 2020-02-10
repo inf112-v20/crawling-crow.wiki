@@ -29,3 +29,9 @@ Skrives på engelsk, dvs. alle metoder og kodedokumentasjon i selve koden.
 
 ### Wiki
 Skrives på norsk.
+
+## IntelliJ tastatursnarveier
+### Auto generate
+Eksempel: generere tester/konstruktører osv.
+- Windows: <kbd>ALT</kbd> + <kbd>Insert</kbd>
+- MacOS: <kbd>CTRL</kbd> + <kbd>Enter</kbd>
