@@ -1,15 +1,13 @@
 ## Krav fra forlesning:
 [Link](https://github.com/sivhollup/inf112/blob/master/v20/07-task-detailing/PITCHME.md#krav----gjennomgang)
-Fundamentalt:
+**Fundamentalt:**
 - vise spillebrett
 - vise robot 
 - vinne spillet
 - avslutte spillet 
-
-Neste iterasjon:
-- kunne utføre lovlig trekk
-- gjennomføre en fase
 - spille en runde
+- gjennomføre en fase
+**Brett spesifikasjoner:**
 - spiller annonserer powerdown
 - robot er i powerdown
 - aktivere robot fra powerdown
@@ -17,22 +15,17 @@ Neste iterasjon:
 - tannhjul roterer robot
 - samlebånd kan rotere robot
 - besøke et flagg
-- spiller plasser flagg
-
-- vise flere roboter
-- når nest siste spiller er ferdig skal timeren på 30 sek settes igang
-- en robot kan dytte en annen
-
-
+- spiller plasser flagg? eller hardkodet flagg?
+**Kort/bevegelse/prioriteringer:**
+- kunne utføre lovlig trekk
 - dele ut kort
 - kunne dele ut kort (er det mulig?, i forhold til powerdown)
 - spiller kan programmere roboten
 - godkjenne program for runden
 - prioritering avgjør rekkefølge på robotenes bevegelser i hver fase
 - prioritering gjøres på nytt for hver fase
-
 - antall kort justeres utfra mengden skade roboten har
-
+**Robotskade:**
 - robot kan få skade
 - robot kan få reparert skade
 - robot dør hvis den havner i hull
@@ -41,22 +34,19 @@ Neste iterasjon:
 - robot kan miste et liv
 - spiller kan dø
 - ta backup
-
-
+**Vegger og laser:**
 - vegger stopper bevegelse hos robot
 - vegger stopper lasere
 - vegger ligger mellom to brikker
 - robot fyrer av laser
 - robot stopper laser
-
-
-
+**Mer enn en spiller:**
+- vise flere roboter
+- når nest siste spiller er ferdig skal timeren på 30 sek settes igang
+- en robot kan dytte en annen
+**Nice to have:**
 - velge brett før spillet begynner
 - velge spillebrett
-
-
-
-NICE TO HAVE:
-- robotens død fjerner optionskort
+- robotens død fjerner alternativskort
 - få et alternativskort
 - bruke alternativskort
