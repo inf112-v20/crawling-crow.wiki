@@ -1,47 +1,62 @@
 ## Krav fra forlesning:
 [Link](https://github.com/sivhollup/inf112/blob/master/v20/07-task-detailing/PITCHME.md#krav----gjennomgang)
+Fundamentalt:
 - vise spillebrett
 - vise robot 
-- vise flere roboter
 - vinne spillet
 - avslutte spillet 
-- kunne dele ut kort
-- besøke et flagg
+
+Neste iterasjon:
 - kunne utføre lovlig trekk
-- dele ut kort
-- robot kan miste et liv
-- spiller kan dø 
-- prioritering avgjør rekkefølge på robotenes bevegelser i hver fase
-- prioritering gjøres på nytt for hver fase
-- robot kan få skade
-- robot kan få reparert skade
-- velge spillebrett
-- robot fyrer av laser
-- plassere flagg
-- ta backup
-- når nest siste spiller er ferdig skal timeren på 30 sek settes igang
-- spiller kan programmere roboten
-- godkjenne program for runden
-- robot dør hvis den havner i hull
-- robot dør hvis den havner utenfor brettet
-- robot dør hvis den får 10 i skade
-- antall kort justeres utfra mengden skade roboten har
-- robotens død fjerner optionskort
+- gjennomføre en fase
 - spille en runde
-- vegger stopper bevegelse hos robot
-- vegger stopper lasere
-- vegger ligger mellom to brikker
-- robot stopper laser
-- en robot kan dytte en annen
 - spiller annonserer powerdown
 - robot er i powerdown
 - aktivere robot fra powerdown
 - samlebånd beveger robot
-- gjennomføre en fase
 - tannhjul roterer robot
 - samlebånd kan rotere robot
+- besøke et flagg
+- spiller plasser flagg
+
+- vise flere roboter
+- når nest siste spiller er ferdig skal timeren på 30 sek settes igang
+- en robot kan dytte en annen
+
+
+- dele ut kort
+- kunne dele ut kort (er det mulig?, i forhold til powerdown)
+- spiller kan programmere roboten
+- godkjenne program for runden
+- prioritering avgjør rekkefølge på robotenes bevegelser i hver fase
+- prioritering gjøres på nytt for hver fase
+
+- antall kort justeres utfra mengden skade roboten har
+
+- robot kan få skade
+- robot kan få reparert skade
+- robot dør hvis den havner i hull
+- robot dør hvis den havner utenfor brettet
+- robot dør hvis den får 10 i skade
+- robot kan miste et liv
+- spiller kan dø
+- ta backup
+
+
+- vegger stopper bevegelse hos robot
+- vegger stopper lasere
+- vegger ligger mellom to brikker
+- robot fyrer av laser
+- robot stopper laser
+
+
+
+- velge brett før spillet begynner
+- velge spillebrett
+
+
+
+NICE TO HAVE:
+- robotens død fjerner optionskort
 - få et alternativskort
 - bruke alternativskort
-- velge brett før spillet begynner
-- dere må sortere disse, presenter det dere tenker skal være med i MVP i
-  innleveringen
