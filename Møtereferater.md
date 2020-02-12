@@ -15,6 +15,9 @@ Vi begynte på **Obligatorisk Oppgave 1**.
 
 # Møtereferat gruppetime 12.02.20 - uke 7
 _Sol og Lise ikke tilstede pga eksamen_
+- Ingen ny oblig.
+- Prøvde å spille det fysiske brettspillet, men det var ikke det samme.
+- Vi ble enige om hvordan vi skal skille UI og "foretningslogikk".
 
 # Møtereferat gruppetime 19.02.20 - uke 8
 
