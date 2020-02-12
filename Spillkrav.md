@@ -1,4 +1,5 @@
 ## Krav fra forlesning:
+[Link](https://github.com/sivhollup/inf112/blob/master/v20/07-task-detailing/PITCHME.md#krav----gjennomgang)
 - vise spillebrett
 - vise robot 
 - vise flere roboter
