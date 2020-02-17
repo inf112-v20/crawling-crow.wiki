@@ -14,3 +14,4 @@
 - Gå gjennom det som er blitt gjort til nå, ikke alle er oppdatert. (Gå gjennom koden)
 - Gå gjennom innlevering 2
 - Gå gjennom issues
+- Tenke/diskutere hvordan vi kan "clean up" koden
