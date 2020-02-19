@@ -2,7 +2,7 @@
 [Link](https://github.com/sivhollup/inf112/blob/master/v20/07-task-detailing/PITCHME.md#krav----gjennomgang)
 
 ### Fundamentalt
-- [x] vise spillebrett #1
+- [x] vise spillebrett [#1](https://github.com/inf112-v20/crawling-crow/issues/1)
 - [x] vise robot [#11](https://github.com/inf112-v20/crawling-crow/issues/11)
 - [ ] vinne spillet [#27](https://github.com/inf112-v20/crawling-crow/issues/27)
 - [ ] avslutte spillet [#28](https://github.com/inf112-v20/crawling-crow/issues/11)
