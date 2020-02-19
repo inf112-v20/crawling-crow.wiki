@@ -22,5 +22,11 @@ _Sol og Lise ikke tilstede pga eksamen_
 - Gikk gjennom hva [@buzzdead](https://github.com/buzzhead) hadde gjort i branchen [`progress`](https://github.com/inf112-v20/crawling-crow/tree/progress)
 
 # Møtereferat gruppetime 19.02.20 - uke 8
+- Gått gjennom det som har skjedd så langt i prosjektet. 
+- Fått tilbakemelding på forrige oblig (118/125). 
+- Begynte på oblig 2. Flinkere til å kommunisere, 
+- Enige om å dele opp i mindre grupper for å jobbe sammen, kommuniser bedre, mer konstruktiv kritikk. 
+- Akseptansekriterier til User stories. 
+- 
 
 # Møtereferat gruppetime 26.02.20 - uke 9
