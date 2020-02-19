@@ -24,8 +24,9 @@ _Sol og Lise ikke tilstede pga eksamen_
 # Møtereferat gruppetime 19.02.20 - uke 8
 - Gått gjennom det som har skjedd så langt i prosjektet. 
 - Fått tilbakemelding på forrige oblig (118/125). 
-- Begynte på oblig 2. Flinkere til å kommunisere, 
+- Begynte på **oblig 2**.
 - Enige om å dele opp i mindre grupper for å jobbe sammen, kommuniser bedre, mer konstruktiv kritikk. 
 - Akseptansekriterier til User stories. 
+- Fått bedre felles forståelse for reglene i spillet.
 
 # Møtereferat gruppetime 26.02.20 - uke 9
