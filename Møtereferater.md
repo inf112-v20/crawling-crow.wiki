@@ -27,6 +27,5 @@ _Sol og Lise ikke tilstede pga eksamen_
 - Begynte på oblig 2. Flinkere til å kommunisere, 
 - Enige om å dele opp i mindre grupper for å jobbe sammen, kommuniser bedre, mer konstruktiv kritikk. 
 - Akseptansekriterier til User stories. 
-- 
 
 # Møtereferat gruppetime 26.02.20 - uke 9
