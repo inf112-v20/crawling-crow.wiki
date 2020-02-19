@@ -1,7 +1,7 @@
 ## Krav fra forlesning:
 [Link](https://github.com/sivhollup/inf112/blob/master/v20/07-task-detailing/PITCHME.md#krav----gjennomgang)
 ### Fundamentalt:
-- vise spillebrett
+- [ ] vise spillebrett
 - vise robot 
 - vinne spillet
 - avslutte spillet 
