@@ -17,6 +17,7 @@
 - Snur programkort
 - Utfør bevegelser i prioritert rekkefølge 
 - Ekspressbånd. De blå tar først et steg, så alle et til
+- Tannhjul roterer
 - Andre element på brettet aktiveres 
 - Laser aktiveres 
 - Skade deles ut
