@@ -15,3 +15,9 @@
 - Gå gjennom innlevering 2
 - Gå gjennom issues
 - Tenke/diskutere hvordan vi kan "clean up" koden
+
+## Agenda 26.02.2020
+- Bli ferdig med innlevering 2
+- Diskutere hva vi skal gjøre videre
+- Lage plan på hva som skal implementeres når?
+- Lage presentasjon til mandag
