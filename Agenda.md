@@ -20,4 +20,4 @@
 - Bli ferdig med innlevering 2
 - Diskutere hva vi skal gjøre videre
 - Lage plan på hva som skal implementeres når?
-- Lage presentasjon til mandag
+- Lage presentasjon til tirsdag
