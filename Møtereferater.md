@@ -1,10 +1,10 @@
-# Møtereferat gruppetime 29.01.20 - uke 5
+# Gruppetime 29.01.20 - uke 5
 Vi begynte på **Obligatorisk Oppgave 1**.
 
 - Avtalte røfflig når vi kunne møtes, men ettersom noen av oss hadde en litt anerledes uke denne uka så ble vi enige om å lage en ordentlig plan på det neste uke (6).
 - Svarte på _Deloppgave_ _1_ og _2_.
 
-# Møtereferat gruppetime 05.02.20 - uke 6
+# Gruppetime 05.02.20 - uke 6
 - Diskuterte prosjektmetodikk og ble enig om elementer av XP
 - Ble enig om å bruke norsk på user stories, akseptansekrav og arbeidsoppgaver/issues (beskrivelse). Engelsk som overskrift i issues og engelsk på tester og koding.
 - Ett planleggingsmøte minst en gang i uken. Felles gruppetime. 
@@ -13,7 +13,7 @@ Vi begynte på **Obligatorisk Oppgave 1**.
 - Bruker slack og wiki på git som dumping av dokumenter og bilder osv. 
 - Være aktiv på slack, tommel opp hvis du har sett noe. 
 
-# Møtereferat gruppetime 12.02.20 - uke 7
+# Gruppetime 12.02.20 - uke 7
 _Sol og Lise ikke tilstede pga eksamen_
 - Ingen ny oblig.
 - Prøvde å spille det fysiske brettspillet, men det var ikke det samme.
@@ -21,7 +21,7 @@ _Sol og Lise ikke tilstede pga eksamen_
     - Skiller det i _packages_ [**roborally.ui**](https://github.com/inf112-v20/crawling-crow/tree/master/src/main/java/roborally/ui) og [**roborally.game**](https://github.com/inf112-v20/crawling-crow/tree/master/src/main/java/roborally/game).
 - Gikk gjennom hva [@buzzdead](https://github.com/buzzhead) hadde gjort i branchen [`progress`](https://github.com/inf112-v20/crawling-crow/tree/progress)
 
-# Møtereferat gruppetime 19.02.20 - uke 8
+# Gruppetime 19.02.20 - uke 8
 - Gått gjennom det som har skjedd så langt i prosjektet. 
 - Fått tilbakemelding på forrige oblig (118/125). 
 - Begynte på **oblig 2**.
@@ -29,4 +29,16 @@ _Sol og Lise ikke tilstede pga eksamen_
 - Akseptansekriterier til User stories. 
 - Fått bedre felles forståelse for reglene i spillet.
 
-# Møtereferat gruppetime 26.02.20 - uke 9
+# Etter forelesning 25.02.20 - uke 9
+_Sigmund kunne ikke være med_
+- Thomas gikk gjennom koden for Lise og Sol, oppklarte uklarheter.
+- Lagde en plan for hva som skal implemteres denne uken
+    - [x] Programkort [#33](https://github.com/inf112-v20/crawling-crow/issues/33)
+    - [ ] Bevegelse [#25](https://github.com/inf112-v20/crawling-crow/issues/25)
+    - [ ] Registere flagg [#29](https://github.com/inf112-v20/crawling-crow/issues/29)
+    - [x] Vinne [#27](https://github.com/inf112-v20/crawling-crow/issues/33)
+
+- Lise og Thomas begynte på bevegelse-funksjoner i robotklassen
+- Tim og Sol lagde enum til programkortene.
+
+# Gruppetime 26.02.20 - uke 9
