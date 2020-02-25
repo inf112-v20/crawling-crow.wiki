@@ -10,14 +10,14 @@
 - Flere brukerhistorier
 - ISSUES!
 
-## Etter forelesning 25.02.2020
-- Gå gjennom koden, hva som er gjort etter refaktorering av UI og foretningslogikk.
-
 ## Gruppetime 19.02.2020
 - Gå gjennom det som er blitt gjort til nå, ikke alle er oppdatert. (Gå gjennom koden)
 - Gå gjennom innlevering 2
 - Gå gjennom issues
 - Tenke/diskutere hvordan vi kan "clean up" koden
+
+## Etter forelesning 25.02.2020
+- Gå gjennom koden, hva som er gjort etter refaktorering av UI og foretningslogikk.
 
 ## Gruppetime 26.02.2020
 - Bli ferdig med innlevering 2
