@@ -30,3 +30,7 @@ _Sol og Lise ikke tilstede pga eksamen_
 - Fått bedre felles forståelse for reglene i spillet.
 
 # Gruppetime 26.02.20 - uke 9
+- Gått gjennom alle punktene i obligatorisk oppgave 2.
+- Til nå mangler vi bare klassediagram og bruksanvisning i readme file og det som skal kodes
+- Blitt enig om endringer i prosjekttavle
+- Omorganisert issues
