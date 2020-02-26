@@ -29,16 +29,4 @@ _Sol og Lise ikke tilstede pga eksamen_
 - Akseptansekriterier til User stories. 
 - Fått bedre felles forståelse for reglene i spillet.
 
-# Etter forelesning 25.02.20 - uke 9
-_Sigmund kunne ikke være med_
-- Thomas gikk gjennom koden for Lise og Sol, oppklarte uklarheter.
-- Lagde en plan for hva som skal implemteres denne uken
-    - [x] Programkort [#33](https://github.com/inf112-v20/crawling-crow/issues/33)
-    - [ ] Bevegelse [#25](https://github.com/inf112-v20/crawling-crow/issues/25)
-    - [ ] Registere flagg [#29](https://github.com/inf112-v20/crawling-crow/issues/29)
-    - [x] Vinne [#27](https://github.com/inf112-v20/crawling-crow/issues/33)
-
-- Lise og Thomas begynte på bevegelse-funksjoner i robotklassen
-- Tim og Sol lagde enum til programkortene.
-
 # Gruppetime 26.02.20 - uke 9
