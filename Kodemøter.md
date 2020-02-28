@@ -1,4 +1,4 @@
-# Kodemøte torsdag 06.02.2020
+# Torsdag 06.02.2020
 **Sol, Sigmund, Thomas, Tim, Lise**
 - Laget en gameboard klasse, igameboard interface, placeableobjects klasse og iplaceableobjects interface. Begge klassene har en test. 
 - Ble enig om at objektet plasserer seg selv først. Blir mest sannsynlig refaktorert senere. 
@@ -11,7 +11,7 @@
 - Begynte på libgdx tutorial og lagde brett.
 - Prøver å legge til robot på brett.
 
-# Kodemøte fredag 07.02.2020
+# Fredag 07.02.2020
 **Sol, Sigmund, Thomas, Tim, Lise**
 - Skrev retroperspektiv
 - Refaktorerte kode til robotklasse og gameboard
@@ -19,7 +19,7 @@
 - Sigmund lagde klassediagram/UML
 - Thomas lagde mange tester, men vi har problemer å få de til å kjøre.
 
-# Kodemøte etter forelesning 25.02.20 - uke 9
+# Tirsdag - etter forelesning 25.02.20 - uke 9
 _Sigmund kunne ikke være med_
 - Thomas gikk gjennom koden for Lise og Sol, oppklarte uklarheter.
 - Lagde en plan for hva som skal implemteres denne uken
@@ -31,7 +31,7 @@ _Sigmund kunne ikke være med_
 - Lise og Thomas begynte på bevegelse-funksjoner i robotklassen
 - Tim og Sol lagde enum til programkortene.
 
-# Kodemøte 28.02.20 - uke 9
+# Fredag 28.02.20 - uke 9
 _Sol kunne ikke være med_
 - Gjort klar til innlevering:
     - Thomas lagde UML klassediagram
