@@ -34,3 +34,23 @@ _Sol og Lise ikke tilstede pga eksamen_
 - Til nå mangler vi bare klassediagram og bruksanvisning i readme file og det som skal kodes
 - Blitt enig om endringer i prosjekttavle
 - Omorganisert issues
+
+# Gruppetime 04.03.20 - uke 10
+
+# Gruppetime 11.03.20 - uke 11
+
+# Gruppetime 18.03.20 - uke 12
+
+# Gruppetime 25.03.20 - uke 13
+
+# Gruppetime 01.04.20 - uke 14
+
+# Gruppetime 08.04.20 - uke 15
+- Påskeferie 
+
+# Gruppetime 15.04.20 - uke 16
+
+# Gruppetime 22.04.20 - uke 17
+
+# Gruppetime 29.04.20 - uke 18
+- siste gruppetime?
