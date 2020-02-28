@@ -26,3 +26,14 @@
 - Lage presentasjon til tirsdag
 - Bruke Issues til både **work task** og **user stories**?
     - Vi er ikke så flinke å oppdatere begge deler.
+
+## Forelesning mandag 02.03.2020
+- Lage presentasjon:
+    - kort om prosjektmetodikk: hvordan jobber dere?
+    - Hva har fungert best frem til nå?
+    - Hva har dere lært mest av frem til nå?
+    - Hva er viktigst å jobbe med fremover?
+    - Demo (både kjørende program og skjermbilder/skisser kan også brukes om dere vil vise noe spesielt dere har planlagt)
+
+## Gruppetime 04.03.2020
+- hva skjer videre
