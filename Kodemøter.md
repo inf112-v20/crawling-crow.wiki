@@ -34,6 +34,7 @@ _Sigmund kunne ikke være med_
 # Kodemøte 28.02.20 - uke 9
 _Sol kunne ikke være med_
 - Gjort klar til innlevering:
-    - Thomas lagde klassediagram
+    - Thomas lagde UML klassediagram
     - Tim fikset på codacy og laget readme
     - Lise laget interfaces og ryddet i kode
+    - Sigmund fikset bugs for kontrollert robot som ikke endret texture
