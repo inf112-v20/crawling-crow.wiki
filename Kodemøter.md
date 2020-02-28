@@ -31,7 +31,7 @@ _Sigmund kunne ikke være med_
 - Lise og Thomas begynte på bevegelse-funksjoner i robotklassen
 - Tim og Sol lagde enum til programkortene.
 
-# Kodemøte etter forelesning 28.02.20 - uke 9
+# Kodemøte 28.02.20 - uke 9
 _Sol kunne ikke være med_
 - Gjort klar til innlevering:
     - Thomas lagde klassediagram
