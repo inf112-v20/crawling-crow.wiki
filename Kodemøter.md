@@ -25,8 +25,15 @@ _Sigmund kunne ikke være med_
 - Lagde en plan for hva som skal implemteres denne uken
     - [x] Programkort [#33](https://github.com/inf112-v20/crawling-crow/issues/33)
     - [x] Bevegelse [#25](https://github.com/inf112-v20/crawling-crow/issues/25)
-    - [ ] Registere flagg [#29](https://github.com/inf112-v20/crawling-crow/issues/29)
+    - [x] Registere flagg [#29](https://github.com/inf112-v20/crawling-crow/issues/29)
     - [x] Vinne [#27](https://github.com/inf112-v20/crawling-crow/issues/33)
 
 - Lise og Thomas begynte på bevegelse-funksjoner i robotklassen
 - Tim og Sol lagde enum til programkortene.
+
+# Kodemøte etter forelesning 28.02.20 - uke 9
+_Sol kunne ikke være med_
+- Gjort klar til innlevering:
+    - Thomas lagde klassediagram
+    - Tim fikset på codacy og laget readme
+    - Lise laget interfaces og ryddet i kode
