@@ -42,7 +42,7 @@ _Sol og Lise ikke tilstede pga eksamen_
 # Gruppetime 18.03.20 - uke 12
 
 # Gruppetime 25.03.20 - uke 13
-- frist for å levere oblig 3
+- Frist for å levere oblig 3
 
 # Gruppetime 01.04.20 - uke 14
 
@@ -56,6 +56,6 @@ _Sol og Lise ikke tilstede pga eksamen_
 # Gruppetime 29.04.20 - uke 18
 
 # Gruppetime 06.05.20 - uke 19
-- fremføringer
-- siste gruppetime?
-- frist for å levere oblig 4 på fredag
+- Fremføringer
+- Siste gruppetime?
+- Frist for å levere oblig 4 på fredag
