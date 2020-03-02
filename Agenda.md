@@ -36,4 +36,14 @@
     - Demo (både kjørende program og skjermbilder/skisser kan også brukes om dere vil vise noe spesielt dere har planlagt)
 
 ## Gruppetime 04.03.2020
-- hva skjer videre
+Ting vi kan prøve å få til?
+generelt sett skade, helse, liv, vinne spill, tape spill.
+- Man må kunne vinne spillet spillet ved å besøke siste flagg (fullføre et spill)
+- Man må kunne spille en komplett runde
+- Det skal være lasere på brettet
+- Det skal være hull på brettet
+- Skademekanismer (spilleren får færre kort ved skade)
+- Spillmekanismer for å skyte andre spillere innen rekkevidde med laser som peker rett frem
+- Fungerende gyro på brettet som flytter robotene
+- Game over etter 3 tapte liv
+
