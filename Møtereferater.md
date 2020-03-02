@@ -59,3 +59,6 @@ _Sol og Lise ikke tilstede pga eksamen_
 - Fremføringer
 - Siste gruppetime?
 - Frist for å levere oblig 4 på fredag
+
+# UKE 23
+EKSAMEN - lykke til 💯 🤞 🍀 😆 
