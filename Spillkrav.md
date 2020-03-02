@@ -40,14 +40,14 @@
 - [ ] ta backup
 
 ### Vegger og laser
-- [ ] vegger stopper bevegelse hos robot
-- [ ] vegger stopper lasere
+- [x] vegger stopper bevegelse hos robot
+- [x] vegger stopper lasere
 - [ ] vegger ligger mellom to brikker
 - [ ] robot fyrer av laser
 - [ ] robot stopper laser
 
 ### Mer enn en spiller
-- [ ] vise flere roboter
+- [x] vise flere roboter
 - [ ] når nest siste spiller er ferdig skal nedtellingen på 30 sek settes igang
 - [ ] en robot kan dytte en annen
 
