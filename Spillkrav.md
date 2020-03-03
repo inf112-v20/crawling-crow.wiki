@@ -42,14 +42,14 @@
 ### Vegger og laser
 - [x] vegger stopper bevegelse hos robot
 - [x] vegger stopper lasere
-- [ ] vegger ligger mellom to brikker
-- [ ] robot fyrer av laser
-- [ ] robot stopper laser
+- [x] vegger ligger mellom to brikker
+- [x] robot fyrer av laser
+- [x] robot stopper laser
 
 ### Mer enn en spiller
 - [x] vise flere roboter
 - [ ] når nest siste spiller er ferdig skal nedtellingen på 30 sek settes igang
-- [ ] en robot kan dytte en annen
+- [x] en robot kan dytte en annen
 
 ### Nice to have
 - [ ] velge brett før spillet begynner
