@@ -36,6 +36,8 @@ _Sol og Lise ikke tilstede pga eksamen_
 - Omorganisert issues
 
 # Gruppetime 04.03.20 - uke 10
+- Ble enige om GUI
+![](https://imgur.com/a/R0fY7Xg)
 
 # Gruppetime 11.03.20 - uke 11
 
