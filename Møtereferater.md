@@ -37,7 +37,7 @@ _Sol og Lise ikke tilstede pga eksamen_
 
 # Gruppetime 04.03.20 - uke 10
 - Ble enige om GUI
-[Bilde til det vi hadde på tavlen](https://imgur.com/a/R0fY7Xg)
+- [Bilde til det vi hadde på tavlen](https://imgur.com/a/R0fY7Xg)
 
 # Gruppetime 11.03.20 - uke 11
 
