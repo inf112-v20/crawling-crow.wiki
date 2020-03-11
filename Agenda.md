@@ -47,3 +47,5 @@ generelt sett skade, helse, liv, vinne spill, tape spill.
 - Fungerende gyro på brettet som flytter robotene
 - Game over etter 3 tapte liv
 
+## Gruppetime 11.03.20
+- diskutere hva vi bør gjøre som neste del, implementere kort eller andre funksjoner etc..
