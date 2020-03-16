@@ -67,6 +67,17 @@ _Alle tilstede_
     - Blir du flyttet av conveyorbelt så skjer roteringen av seg selv på feltet før 
     - Går du oppå conveyorbelt vil du ikke roteres eller flyttes før neste fase
 
+# Gruppemøte 16.03.20 - uke 12
+- Begynte på oblig 3, vente med det resten til neste uke.
+- Fortsatt bli bedre kommunikasjon
+- Lagt til mvp tag på brukerhistorier som ikke er nice to have
+- Gikk gjennom branchen testmenu og merget den med refactoring
+- Thomas skriv dine punkt her:
+    - 
+
+# Gruppemøte 17.03.20 - uke 12
+
+
 # Gruppetime 18.03.20 - uke 12
 
 # Gruppetime 25.03.20 - uke 13
