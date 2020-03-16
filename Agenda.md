@@ -49,3 +49,6 @@ generelt sett skade, helse, liv, vinne spill, tape spill.
 
 ## Gruppetime 11.03.20
 - diskutere hva vi bør gjøre som neste del, implementere kort eller andre funksjoner etc..
+
+## Forelesningstid 16.03.20
+- Se på oblig 3
