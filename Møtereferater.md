@@ -73,7 +73,7 @@ _Alle tilstede_
 - Lagt til mvp tag på brukerhistorier som ikke er nice to have
 - Gikk gjennom branchen testmenu og merget den med refactoring
 - Thomas skriv dine punkt her
-    - 
+    - 🌍 
 
 # Gruppemøte 17.03.20 - uke 12
 
