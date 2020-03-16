@@ -16,7 +16,7 @@
 - [ ] samlebånd beveger robot
 - [ ] tannhjul roterer robot
 - [ ] samlebånd kan rotere robot
-- [ ] besøke et flagg [#23](https://github.com/inf112-v20/crawling-crow/issues/23) og [#29](https://github.com/inf112-v20/crawling-crow/issues/29)
+- [x] besøke et flagg [#23](https://github.com/inf112-v20/crawling-crow/issues/23) og [#29](https://github.com/inf112-v20/crawling-crow/issues/29)
 - [ ] spiller plasser flagg? eller hardkodet flagg?
 
 ### Kort/bevegelse/prioriteringer
