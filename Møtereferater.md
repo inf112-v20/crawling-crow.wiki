@@ -81,6 +81,7 @@ _Sigmund sen, resten tilstede_
     - playNextCard() - refactor?
     - moveRobots() - blir bare brukt til funMode? Deprecate?
     - Refaktorer ut noen metoder til egne klasser "Round" og "Fase"
+    - getCards() - refaktorere for bedre lesbarhet
 - RobotLogic
     - Refactor name of method: backToCheckPoint() (returns to start pos)
 - Robot
