@@ -81,6 +81,7 @@ _Alle tilstede_
 
 # Gruppetime 18.03.20 - uke 12
 
+
 # Gruppetime 25.03.20 - uke 13
 - Frist for å levere oblig 3
 
