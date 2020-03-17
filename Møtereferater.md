@@ -73,7 +73,7 @@ _Alle tilstede_
 - Fortsatt bli bedre kommunikasjon
 - Lagt til mvp tag på brukerhistorier som ikke er nice to have
 - Gikk gjennom branchen testmenu og merget den med refactoring
-cleanup plan:
+### Cleanup plan:
 - Game klassen
     - Markér følgende klasser med kommentarer, så det er tydelig at dem bare blir brukt ved bugtest/piltaster. Eventuelt vurdér å fjerne fra koden: (A) Game.firelaser(). (B) Game.getRobot() 
     - robots er lagret i både Game og GameOptions. Velg én plass å lagre dette.
