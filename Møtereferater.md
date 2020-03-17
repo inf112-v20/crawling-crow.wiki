@@ -68,7 +68,7 @@ _Alle tilstede_
     - Går du oppå conveyorbelt vil du ikke roteres eller flyttes før neste fase
 
 # Gruppemøte 16.03.20 - uke 12
-_Alle tilstede_
+_Sigmund sen, resten tilstede_
 - Begynte på oblig 3, vente med det resten til neste uke.
 - Fortsatt bli bedre kommunikasjon
 - Lagt til mvp tag på brukerhistorier som ikke er nice to have
@@ -92,7 +92,8 @@ _Alle tilstede_
     - Bruke samme notasjon ved robot? View, Logic etc?
 
 # Gruppemøte 17.03.20 - uke 12
-
+_Sigmund ikke her, resten tilstede_
+- Begynte på cleanup plan og refactorering
 
 # Gruppetime 18.03.20 - uke 12
 
