@@ -73,8 +73,23 @@ _Alle tilstede_
 - Fortsatt bli bedre kommunikasjon
 - Lagt til mvp tag på brukerhistorier som ikke er nice to have
 - Gikk gjennom branchen testmenu og merget den med refactoring
-- Thomas skriv dine punkt her
-    - 🌍 
+cleanup plan:
+- Game klassen
+    - Markér følgende klasser med kommentarer, så det er tydelig at dem bare blir brukt ved bugtest/piltaster. Eventuelt vurdér å fjerne fra koden: (A) Game.firelaser(). (B) Game.getRobot() 
+    - robots er lagret i både Game og GameOptions. Velg én plass å lagre dette.
+    - Game.removeOutOfBoundsRobots() - refactor method
+    - playNextCard() - refactor?
+    - moveRobots() - blir bare brukt til funMode? Deprecate?
+    - Refaktorer ut noen metoder til egne klasser "Round" og "Fase"
+- RobotLogic
+    - Refactor name of method: backToCheckPoint() (returns to start pos)
+- Robot
+    - Robot.moveRobot() - vurdér refaktorering av dx dy til enkel verdi (evt Direction)
+    - Fikse interfaces etc.
+- ProgramCards
+    - Refactor -> refactor "DeckOfCards" e.l.
+- MakeCards
+    - Bruke samme notasjon ved robot? View, Logic etc?
 
 # Gruppemøte 17.03.20 - uke 12
 
