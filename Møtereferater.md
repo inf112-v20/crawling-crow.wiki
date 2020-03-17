@@ -68,6 +68,7 @@ _Alle tilstede_
     - Går du oppå conveyorbelt vil du ikke roteres eller flyttes før neste fase
 
 # Gruppemøte 16.03.20 - uke 12
+_Alle tilstede_
 - Begynte på oblig 3, vente med det resten til neste uke.
 - Fortsatt bli bedre kommunikasjon
 - Lagt til mvp tag på brukerhistorier som ikke er nice to have
