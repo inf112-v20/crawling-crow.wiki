@@ -67,7 +67,7 @@ _Alle tilstede_
     - Blir du flyttet av conveyorbelt så skjer roteringen av seg selv på feltet før 
     - Går du oppå conveyorbelt vil du ikke roteres eller flyttes før neste fase
 
-# Gruppemøte 16.03.20 - uke 12
+# Gruppemøte 16.03.20 (ikke obligatorisk) - uke 12
 _Sigmund sen, resten tilstede_
 - Begynte på oblig 3, vente med det resten til neste uke.
 - Fortsatt bli bedre kommunikasjon
@@ -91,7 +91,7 @@ _Sigmund sen, resten tilstede_
 - MakeCards
     - Bruke samme notasjon ved robot? View, Logic etc?
 
-# Gruppemøte 17.03.20 - uke 12
+# Gruppemøte 17.03.20 (ikke obligatorisk) - uke 12
 _Sigmund ikke her, resten tilstede_
 - Begynte på cleanup plan og refactorering
 
