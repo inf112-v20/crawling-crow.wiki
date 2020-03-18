@@ -97,7 +97,9 @@ _Sigmund ikke her, resten tilstede_
 - Begynte på cleanup plan og refactorering
 
 # Gruppetime 18.03.20 - uke 12
-
+_Alle tilstede_
+- Fortsatte å gå gjennom clean-up
+- Programmerte kort kalles registers, 1 programmert kort er en register.
 
 # Gruppetime 25.03.20 - uke 13
 - Frist for å levere oblig 3
