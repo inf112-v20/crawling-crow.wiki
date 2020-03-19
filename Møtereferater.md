@@ -101,9 +101,9 @@ _Alle tilstede_
 - Fortsatte å gå gjennom clean-up
 - Programmerte kort kalles registers, 1 programmert kort er en register.
 
-# Gruppemøte 23.03.20 - uke 13
+# Gruppemøte 23.03.20 (ikke obligatorisk) - uke 13
 
-# Gruppemøte 24.03.20 - uke 13
+# Gruppemøte 24.03.20 (ikke obligatorisk) - uke 13
 
 # Gruppetime 25.03.20 - uke 13
 - Frist for å levere oblig 3
