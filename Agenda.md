@@ -52,3 +52,6 @@ generelt sett skade, helse, liv, vinne spill, tape spill.
 
 ## Forelesningstid 16.03.20
 - Se på oblig 3
+
+## Neste møte
+- Bli enige om hva **skiftenøkkel/hammer** skal gjøre, skal denne gi 1 liv (+ alternativkort) eller 2 liv?
