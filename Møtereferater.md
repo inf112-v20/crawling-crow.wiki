@@ -67,35 +67,6 @@ _Alle tilstede_
     - Blir du flyttet av conveyorbelt så skjer roteringen av seg selv på feltet før 
     - Går du oppå conveyorbelt vil du ikke roteres eller flyttes før neste fase
 
-# Gruppemøte 16.03.20 (ikke obligatorisk) - uke 12
-_Sigmund sen, resten tilstede_
-- Begynte på oblig 3, vente med det resten til neste uke.
-- Fortsatt bli bedre kommunikasjon
-- Lagt til mvp tag på brukerhistorier som ikke er nice to have
-- Gikk gjennom branchen testmenu og merget den med refactoring
-### Cleanup plan:
-- Game klassen
-    - Markér følgende klasser med kommentarer, så det er tydelig at dem bare blir brukt ved bugtest/piltaster. Eventuelt vurdér å fjerne fra koden: (A) Game.firelaser(). (B) Game.getRobot() 
-    - robots er lagret i både Game og GameOptions. Velg én plass å lagre dette.
-    - Game.removeOutOfBoundsRobots() - refactor method
-    - playNextCard() - refactor?
-    - moveRobots() - blir bare brukt til funMode? Deprecate?
-    - Refaktorer ut noen metoder til egne klasser "Round" og "Fase"
-    - getCards() - refaktorere for bedre lesbarhet
-- RobotLogic
-    - Refactor name of method: backToCheckPoint() (returns to start pos)
-- Robot
-    - Robot.moveRobot() - vurdér refaktorering av dx dy til enkel verdi (evt Direction)
-    - Fikse interfaces etc.
-- ProgramCards
-    - Refactor -> refactor "DeckOfCards" e.l.
-- MakeCards
-    - Bruke samme notasjon ved robot? View, Logic etc?
-
-# Gruppemøte 17.03.20 (ikke obligatorisk) - uke 12
-_Sigmund ikke her, resten tilstede_
-- Begynte på cleanup plan og refactorering
-
 # Gruppetime 18.03.20 - uke 12
 _Alle tilstede_
 - Fortsatte å gå gjennom clean-up
