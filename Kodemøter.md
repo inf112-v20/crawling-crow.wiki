@@ -38,3 +38,37 @@ _Sol kunne ikke være med_
     - Tim fikset på codacy og laget readme
     - Lise laget interfaces og ryddet i kode
     - Sigmund fikset bugs for kontrollert robot som ikke endret texture
+
+# Mandag 16.03.20 (ikke obligatorisk) - uke 12
+_Sigmund sen, resten tilstede_
+- Begynte på oblig 3, vente med det resten til neste uke.
+- Fortsatt bli bedre kommunikasjon
+- Lagt til mvp tag på brukerhistorier som ikke er nice to have
+- Gikk gjennom branchen testmenu og merget den med refactoring
+### Cleanup plan:
+- Game klassen
+    - Markér følgende klasser med kommentarer, så det er tydelig at dem bare blir brukt ved bugtest/piltaster. Eventuelt vurdér å fjerne fra koden: (A) Game.firelaser(). (B) Game.getRobot() 
+    - robots er lagret i både Game og GameOptions. Velg én plass å lagre dette.
+    - Game.removeOutOfBoundsRobots() - refactor method
+    - playNextCard() - refactor?
+    - moveRobots() - blir bare brukt til funMode? Deprecate?
+    - Refaktorer ut noen metoder til egne klasser "Round" og "Fase"
+    - getCards() - refaktorere for bedre lesbarhet
+- RobotLogic
+    - Refactor name of method: backToCheckPoint() (returns to start pos)
+- Robot
+    - Robot.moveRobot() - vurdér refaktorering av dx dy til enkel verdi (evt Direction)
+    - Fikse interfaces etc.
+- ProgramCards
+    - Refactor -> refactor "DeckOfCards" e.l.
+- MakeCards
+    - Bruke samme notasjon ved robot? View, Logic etc?
+
+# Tirsdag 17.03.20 (ikke obligatorisk) - uke 12
+_Sigmund ikke her, resten tilstede_
+- Begynte på cleanup plan og refactorering
+
+# Mandag 23.03.20 - uke 13
+_Thomas ikke her, resten tilstede_
+- begynte å gå gjennom move-metodene, ble branchet ut til new-move med directions
+- la til noen rotasjoner på conveyorbelt
