@@ -70,5 +70,13 @@ _Sigmund ikke her, resten tilstede_
 
 # Mandag 23.03.20 - uke 13
 _Thomas ikke her, resten tilstede_
-- begynte å gå gjennom move-metodene, ble branchet ut til new-move med directions
-- la til noen rotasjoner på conveyorbelt
+- Begynte å gå gjennom move-metodene, ble branchet ut til new-move med directions
+- La til noen rotasjoner på conveyorbelt
+
+# Tirsdag 24.03.20 - uke 13
+_Sol ikke her, resten tilstede_
+- Begynte på move metodene på nytt
+- Gikk i direction enum og la til gridpoint2
+- Lagde tester til direction gridpoint
+- Movemetode og movevalues i robotlogic er deprecate
+- 
