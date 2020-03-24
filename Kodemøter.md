@@ -1,5 +1,5 @@
 # Torsdag 06.02.2020
-**Sol, Sigmund, Thomas, Tim, Lise**
+_Alle tilstede_
 - Laget en gameboard klasse, igameboard interface, placeableobjects klasse og iplaceableobjects interface. Begge klassene har en test. 
 - Ble enig om at objektet plasserer seg selv først. Blir mest sannsynlig refaktorert senere. 
 - Lagde position klasse og iposition interface og tester for position. 
@@ -12,7 +12,7 @@
 - Prøver å legge til robot på brett.
 
 # Fredag 07.02.2020
-**Sol, Sigmund, Thomas, Tim, Lise**
+_Alle tilstede_
 - Skrev retroperspektiv
 - Refaktorerte kode til robotklasse og gameboard
 - Lagde en test som fungerte
@@ -20,7 +20,7 @@
 - Thomas lagde mange tester, men vi har problemer å få de til å kjøre.
 
 # Tirsdag - etter forelesning 25.02.20 - uke 9
-_Sigmund kunne ikke være med_
+_Sigmund kunne ikke være med, resten tilstede_
 - Thomas gikk gjennom koden for Lise og Sol, oppklarte uklarheter.
 - Lagde en plan for hva som skal implemteres denne uken
     - [x] Programkort [#33](https://github.com/inf112-v20/crawling-crow/issues/33)
@@ -32,7 +32,7 @@ _Sigmund kunne ikke være med_
 - Tim og Sol lagde enum til programkortene.
 
 # Fredag 28.02.20 - uke 9
-_Sol kunne ikke være med_
+_Sol kunne ikke være med, resten tilstede_
 - Gjort klar til innlevering:
     - Thomas lagde UML klassediagram
     - Tim fikset på codacy og laget readme
