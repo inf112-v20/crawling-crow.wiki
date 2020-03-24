@@ -79,4 +79,8 @@ _Sol ikke her, resten tilstede_
 - Gikk i direction enum og la til gridpoint2
 - Lagde tester til direction gridpoint
 - Movemetode og movevalues i robotlogic er deprecate
-- 
+- Begynte på refakorering av movemetode i robot
+- Endret moveRobot til tryToMove i robot
+- Endret argumentene fra dx,dy til gridpoint i moverobot irobotview og robotview og endret navnet til
+- Endret noen argumenter fra x/dx, y/dy til gridpoint pos, begynte på kaninhullet
+- Diskuterte interfaces, enums som ikke blir brukt.
