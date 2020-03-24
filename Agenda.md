@@ -55,5 +55,12 @@ generelt sett skade, helse, liv, vinne spill, tape spill.
 
 ## Gruppetime 25.03.20
 - Bli enige om hva **skiftenøkkel/hammer** skal gjøre, skal denne gi 1 liv (+ alternativkort) eller 2 liv?
-- Bli ferdig med oblig 3
-- Få laget flere tester
+- Diskutere enums og interfaces, hva skal vi bruke? !!!!!!!!
+- Gjøre klar oblig 3 til innlevering: 
+    - skrive retrospektiv 
+    - fjerne unødvendig kode i master 
+    - lage klassediagram (ikke like heftig som sist)
+    - skrive manuelle tester
+    - oppdatere readme
+    - Få laget flere tester ??
+
