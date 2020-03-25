@@ -77,6 +77,12 @@ _Alle tilstede_
 - Blitt enig om å ha enkle interface som IRobot og IRobotLogic, heller videreutvikle til mer deskriptive interfaces hvis vi har tid til det (som f.eks IProgramable, IKillable, IMovable etc).
 - Blitt enig om at hammer/wrench gir bare et liv, samme som wrench og legger til alternativkort hvis vi får tid.
 - Kommet godt i gang med oblig 3, mangler finishing touches som linker og codecy gjennomgang.
+- Mangler:
+    - merging til master og fjerning av unødvendig kode
+    - lage klassediagram
+    - oppdatere readme
+    - lage tester
+    - fikse innleveringstekst i forhold til codacy
 
 # Gruppetime 01.04.20 - uke 14
 
