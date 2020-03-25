@@ -73,7 +73,10 @@ _Alle tilstede_
 - Programmerte kort kalles registers, 1 programmert kort er en register.
 
 # Gruppetime 25.03.20 - uke 13
-- Frist for å levere oblig 3 fredag
+_Alle tilstede_
+- Blitt enig om å ha enkle interface som IRobot og IRobotLogic, heller videreutvikle til mer deskriptive interfaces hvis vi har tid til det (som f.eks IProgramable, IKillable, IMovable etc).
+- Blitt enig om at hammer/wrench gir bare et liv, samme som wrench og legger til alternativkort hvis vi får tid.
+- Kommet godt i gang med oblig 3, mangler finishing touches som linker og codecy gjennomgang.
 
 # Gruppetime 01.04.20 - uke 14
 
