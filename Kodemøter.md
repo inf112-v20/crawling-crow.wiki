@@ -86,4 +86,10 @@ _Sol ikke her, resten tilstede_
 - Diskuterte interfaces, enums som ikke blir brukt.
 
 # Torsdag 26.03.20 - uke 13
--
+_Alle tilstede_
+- Lage issue på ting vi må gjøre, #122
+- Delte oss opp:
+    - Sol og Lise lagde klassediagram
+    - Tim, Sigmund og Thomas refaktorerte game klasse til faseklasse og rundeklasse
+
+# Fredag 27.03.20 - uke 13
