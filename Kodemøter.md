@@ -84,3 +84,6 @@ _Sol ikke her, resten tilstede_
 - Endret argumentene fra dx,dy til gridpoint i moverobot irobotview og robotview og endret navnet til
 - Endret noen argumenter fra x/dx, y/dy til gridpoint pos, begynte på kaninhullet
 - Diskuterte interfaces, enums som ikke blir brukt.
+
+# Torsdag 26.03.20 - uke 13
+-
