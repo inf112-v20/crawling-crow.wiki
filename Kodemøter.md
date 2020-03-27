@@ -89,7 +89,13 @@ _Sol ikke her, resten tilstede_
 _Alle tilstede_
 - Lage issue på ting vi må gjøre, #122
 - Delte oss opp:
-    - Sol og Lise lagde klassediagram
+    - Sol og Lise lagde klassediagram - ikke brukbar
     - Tim, Sigmund og Thomas refaktorerte game klasse til faseklasse og rundeklasse
 
 # Fredag 27.03.20 - uke 13
+_Alle tilstede_
+- Fortsatte på klargjøring av innlevering
+- Lagde tester til robot
+- ble laget nytt klassediagram
+- oppdaterte readme
+- leverte inn oblig 3
