@@ -106,4 +106,4 @@ _Sigmund og Sol ikke her, resten tilstede_
 - Fikset slik at en runde og faser kjører som de skal nå
 - Jobbet med events og refaktorerte waitMoveEvents -> flyttet den til game klassen
 
-Tirsdag 31.03.20 - uke 14
+# Tirsdag 31.03.20 - uke 14
