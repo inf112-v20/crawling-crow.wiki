@@ -99,3 +99,11 @@ _Alle tilstede_
 - ble laget nytt klassediagram
 - oppdaterte readme
 - leverte inn oblig 3
+
+# Mandag 30.03.20 - uke 14
+_Sigmund og Sol ikke her, resten tilstede_
+- Gikk gjennom koden
+- Fikset slik at en runde og faser kjører som de skal nå
+- Jobbet med events og refaktorerte waitMoveEvents -> flyttet den til game klassen
+
+Tirsdag 31.03.20 - uke 14
