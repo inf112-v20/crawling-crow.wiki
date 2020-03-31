@@ -17,7 +17,7 @@
 - [x] tannhjul roterer robot
 - [x] samlebånd kan rotere robot
 - [x] besøke et flagg [#23](https://github.com/inf112-v20/crawling-crow/issues/23) og [#29](https://github.com/inf112-v20/crawling-crow/issues/29)
-- [ ] spiller plasser flagg? eller hardkodet flagg?
+- [x] hardkodet flagg
 
 ### Kort/bevegelse/prioriteringer
 - [ ] kunne utføre lovlig trekk
@@ -25,19 +25,19 @@
 - [ ] kunne dele ut kort (er det mulig?, i forhold til powerdown)
 - [x] spiller kan programmere roboten [#24](https://github.com/inf112-v20/crawling-crow/issues/24)
 - [x] godkjenne program for runden
-- [ ] prioritering avgjør rekkefølge på robotenes bevegelser i hver fase
-- [ ] prioritering gjøres på nytt for hver fase
+- [x] prioritering av programkort avgjør rekkefølge på robotenes bevegelser i hver fase
+- [x] prioritering av programkort gjøres på nytt for hver fase
 - [x] antall kort justeres utfra mengden skade roboten har
 
 ### Robotskade
 - [x] robot kan få skade
 - [x] robot kan få reparert skade
 - [x] robot dør hvis den havner i hull
-- [ ] robot dør hvis den havner utenfor brettet
+- [x] robot dør hvis den havner utenfor brettet
 - [x] robot dør hvis den får 10 i skade
 - [x] robot kan miste et liv
 - [x] spiller kan dø
-- [ ] ta backup
+- [x] ta backup
 
 ### Vegger og laser
 - [x] vegger stopper bevegelse hos robot
