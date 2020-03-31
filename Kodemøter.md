@@ -104,6 +104,13 @@ _Alle tilstede_
 _Sigmund og Sol ikke her, resten tilstede_
 - Gikk gjennom koden
 - Fikset slik at en runde og faser kjører som de skal nå
-- Jobbet med events og refaktorerte waitMoveEvents -> flyttet den til game klassen
+- Jobbet med events og refaktorerte waitMoveEvents -> flyttet deler av koden til game klassen
 
 # Tirsdag 31.03.20 - uke 14
+_Alle tilstede_
+- Oppdaterte project board
+- Separert deler av dealcards metode i game til robotlogic som der heter draw cards.
+- Laget tester 
+    - som verifiserer at man har tatt skade og sjekker at man får riktig mengde kort.
+    - som verifiserer at man kommer tilbake til riktig sted når man blir ødelagt. 
+- Gått gjennom testene, rettet opp der det var feil.
