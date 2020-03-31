@@ -64,3 +64,7 @@ generelt sett skade, helse, liv, vinne spill, tape spill.
     - oppdatere readme
     - Få laget flere tester ??
 
+## Gruppetime 01.04.20
+- Begynne med powerdown implementasjon?
+- Diskutere hvordan det skal implementeres
+- mer refaktorering?
