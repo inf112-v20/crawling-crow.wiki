@@ -85,9 +85,14 @@ _Alle tilstede_
     - fikse innleveringstekst i forhold til codacy
 
 # Gruppetime 01.04.20 - uke 14
+_Alle tilstede_
+- Gjennomgang av kode, det som ble endret på fra sist møte
+- Refaktorerte noen navn for mer klarhet i nye conveyormove metoden i phase
+- Flyttet på noen klasser og mapper
+- Lagde ny abstrakt klasse: conveyornormal og begynte på å få conveyorbelts der 
 
 # Gruppetime 08.04.20 - uke 15
-- Påskeferie 
+- Påskeferie
 
 # Gruppetime 15.04.20 - uke 16
 
