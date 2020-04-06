@@ -68,3 +68,8 @@ generelt sett skade, helse, liv, vinne spill, tape spill.
 - Begynne med powerdown implementasjon?
 - Diskutere hvordan det skal implementeres
 - mer refaktorering?
+
+## Kodemøte 14.04.20
+- Bestemme om vi skal ha AI, nettverk etc.
+- Begynne på oblig 4 - se på ting
+- UI design
