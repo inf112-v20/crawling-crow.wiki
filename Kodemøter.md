@@ -114,3 +114,8 @@ _Alle tilstede_
     - som verifiserer at man har tatt skade og sjekker at man får riktig mengde kort.
     - som verifiserer at man kommer tilbake til riktig sted når man blir ødelagt. 
 - Gått gjennom testene, rettet opp der det var feil.
+
+# Mandag 06.04.20 - uke 15
+_Sol ikke tilstede, resten tilstede_
+- Snakket mye om UI og litt om nettverk
+- Lagde ny UI - ligger i wiki.
