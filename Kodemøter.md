@@ -119,3 +119,9 @@ _Alle tilstede_
 _Sol ikke tilstede, resten tilstede_
 - Snakket mye om UI og litt om nettverk
 - Lagde ny UI - ligger i wiki.
+
+# Tirsdag 14.04.20 - uke 16
+- Valgt fremføringsdag, 5. mai kl 12.25-12.35
+- Nettverksvalg - AI nettverk for det første, men hvis vi klarer å få til noe annet da tar vi det
+- Begynte på oblig 4 - en del som må gjøres uken før innlevering
+- Gikk gjennom noe av det som ble gjort i påsken
