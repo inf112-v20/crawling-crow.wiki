@@ -73,3 +73,4 @@ generelt sett skade, helse, liv, vinne spill, tape spill.
 - Bestemme om vi skal ha AI, nettverk etc.
 - Begynne på oblig 4 - se på ting
 - UI design
+- Sette opp tid på når vi har lyst å ha presentasjon på zoom
