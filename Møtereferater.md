@@ -95,6 +95,8 @@ _Alle tilstede_
 - Påskeferie
 
 # Gruppetime 15.04.20 - uke 16
+_Tim ikke tilstede, resten tilstede_
+- Gikk hver for oss for å jobbe solo
 
 # Gruppetime 22.04.20 - uke 17
 
