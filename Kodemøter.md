@@ -125,3 +125,6 @@ _Sol ikke tilstede, resten tilstede_
 - Nettverksvalg - AI nettverk for det første, men hvis vi klarer å få til noe annet da tar vi det
 - Begynte på oblig 4 - en del som må gjøres uken før innlevering
 - Gikk gjennom noe av det som ble gjort i påsken
+
+# Mandag 20.04.20 - uke 17
+- 
