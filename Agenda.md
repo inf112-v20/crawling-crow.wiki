@@ -74,3 +74,9 @@ generelt sett skade, helse, liv, vinne spill, tape spill.
 - Begynne på oblig 4 - se på ting
 - UI design
 - Sette opp tid på når vi har lyst å ha presentasjon på zoom
+
+## Møte 20.04.20
+- Gjennomgang av hva alle sammen har jobbet med.
+- Diskutere branching
+    - Kan bli problematisk fremover hvis vi fortsetter å lage så mange ulike brancher med store endringer.
+- Gjennomgang av de resterende oppgavene og brukerhistoriene.
