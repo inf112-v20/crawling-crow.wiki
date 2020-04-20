@@ -129,4 +129,6 @@ _Alle tilstede_
 
 # Mandag 20.04.20 - uke 17
 _Sigmund ikke tilstede, resten tilstede_
-- Gått gjennom vi alle har gjort
+- Gått gjennom hva vi alle har gjort til nå
+- Snakket om at vi kanskje hadde litt for mange branches
+- Snart begynne å merge de, kan bli store problemer
