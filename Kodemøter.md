@@ -121,10 +121,12 @@ _Sol ikke tilstede, resten tilstede_
 - Lagde ny UI - ligger i wiki.
 
 # Tirsdag 14.04.20 - uke 16
+_Alle tilstede_
 - Valgt fremføringsdag, 5. mai kl 12.25-12.35
 - Nettverksvalg - AI nettverk for det første, men hvis vi klarer å få til noe annet da tar vi det
 - Begynte på oblig 4 - en del som må gjøres uken før innlevering
 - Gikk gjennom noe av det som ble gjort i påsken
 
 # Mandag 20.04.20 - uke 17
-- 
+_Sigmund ikke tilstede, resten tilstede_
+- Gått gjennom vi alle har gjort
