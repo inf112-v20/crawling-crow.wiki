@@ -99,6 +99,11 @@ _Tim ikke tilstede, resten tilstede_
 - Gikk hver for oss for å jobbe solo
 
 # Gruppetime 22.04.20 - uke 17
+_Alle tilstede_
+- Merget UI elements med develop
+- Sigmund hjalp Lise med å bli ferdig med Timer. 
+- Merget Timer med develop
+- Hjalp Sol med å komme videre med PowerDown.
 
 # Gruppetime 29.04.20 - uke 18
 
