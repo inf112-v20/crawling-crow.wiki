@@ -20,9 +20,9 @@
 - [x] hardkodet flagg
 
 ### Kort/bevegelse/prioriteringer
-- [ ] kunne utføre lovlig trekk
+- [x] kunne utføre lovlig trekk
 - [x] dele ut kort
-- [ ] kunne dele ut kort (er det mulig?, i forhold til powerdown)
+- [ ] kunne dele ut kort (er det mulig?, i forhold til effektnedkoblingsmodusen)
 - [x] spiller kan programmere roboten [#24](https://github.com/inf112-v20/crawling-crow/issues/24)
 - [x] godkjenne program for runden
 - [x] prioritering av programkort avgjør rekkefølge på robotenes bevegelser i hver fase
