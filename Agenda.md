@@ -88,6 +88,10 @@ generelt sett skade, helse, liv, vinne spill, tape spill.
 - Refaktorering?
 - Kanskje begynne å se på presentasjonen
     - Flere map? hva som skal brukes til presentasjon.
+    - demo
+    - hva er det viktigste dere har lært
+    - hvordan har nedstengingen av universitet påvirket prosjektet
+    - hva (hvis noe) ville dere gjort annerledes med den erfaringen dere har opparbeidet dere
 
 ## UKE 19
 - Presentasjon ferdig til mandag, presentasjon tirsdag.
