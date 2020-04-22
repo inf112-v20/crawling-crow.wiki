@@ -94,7 +94,7 @@ generelt sett skade, helse, liv, vinne spill, tape spill.
     - hva (hvis noe) ville dere gjort annerledes med den erfaringen dere har opparbeidet dere
 
 ## UKE 19
-- Presentasjon ferdig til mandag, presentasjon tirsdag.
+- Presentasjon ferdig til mandag, presentasjon tirsdag 5. mai 12.25-12.35.
 - Ferdigstille prosjekt
 - Gjøre ferdig innlevering, skriving, lage klassediagram etc.
 - Frist innlevering fredag 08.05.20 - kl 16.
