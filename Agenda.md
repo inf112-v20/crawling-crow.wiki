@@ -80,3 +80,17 @@ generelt sett skade, helse, liv, vinne spill, tape spill.
 - Diskutere branching
     - Kan bli problematisk fremover hvis vi fortsetter å lage så mange ulike brancher med store endringer.
 - Gjennomgang av de resterende oppgavene og brukerhistoriene.
+
+## UKE 18
+- Gå gjennom det vi har gjort til nå
+- Hjelpe hverandre
+- Prøve å bli ferdig med alle oppgavene? merge branches?
+- Refaktorering?
+- Kanskje begynne å se på presentasjonen
+    - Flere map? hva som skal brukes til presentasjon.
+
+## UKE 19
+- Presentasjon ferdig til mandag, presentasjon tirsdag.
+- Ferdigstille prosjekt
+- Gjøre ferdig innlevering, skriving, lage klassediagram etc.
+- Frist innlevering fredag 08.05.20 - kl 16.
