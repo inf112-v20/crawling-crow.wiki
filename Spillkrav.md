@@ -48,7 +48,7 @@
 
 ### Mer enn en spiller
 - [x] vise flere roboter
-- [ ] når nest siste spiller er ferdig skal nedtellingen på 30 sek settes igang
+- [x] når nest siste spiller er ferdig skal nedtellingen på 30 sek settes igang
 - [x] en robot kan dytte en annen
 
 ### Nice to have
