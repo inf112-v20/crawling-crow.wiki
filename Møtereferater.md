@@ -137,3 +137,20 @@ _Sigmund ikke tilstede, resten tilstede_
 _Sigmund og Thomas ikke tilstede, resten tilstede_
 - Snakket om hva vi har gjort
 - Spurte hverandre om det var noe vi trengte hjelp med 
+
+# Mandag 27.04.20 - uke 18
+_Alle tilstede_
+- Jobbet hver for oss i grupper
+- Laget check for timer
+- Hjalp Sol med powerdown
+- Thomas og Tim jobbet med debug av register
+- Ny bug: laserdamage registreres etter runden er over: fikset!
+
+# Tirsdag 28.04.20 - uke 18
+
+
+# Mandag 04.05.20 - uke 19
+
+
+# Tirsdag 05.05.20 - uke 19
+- Presentasjon
