@@ -148,7 +148,7 @@ _Alle tilstede_
 
 # Tirsdag 28.04.20 - uke 18
 - Merget mange branches sammen, nå ligger mesteparten i develop-temp
-- Vi skal teste spillet
+- Vi testet spillet hver for oss
 
 # Mandag 04.05.20 - uke 19
 
