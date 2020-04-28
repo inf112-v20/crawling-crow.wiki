@@ -15,7 +15,7 @@ _Alle tilstede_
 - Være aktiv på slack, tommel opp hvis du har sett noe. 
 
 # Gruppetime 12.02.20 - uke 7
-_Sol og Lise ikke tilstede pga eksamen, resten tilstede _
+_Sol og Lise ikke tilstede pga eksamen, resten tilstede_
 - Ingen ny oblig.
 - Prøvde å spille det fysiske brettspillet, men det var ikke det samme.
 - Vi ble enige om hvordan vi skal skille UI og "foretningslogikk". Se issue #21.
