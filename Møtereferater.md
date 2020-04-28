@@ -147,11 +147,12 @@ _Alle tilstede_
 - Ny bug: laserdamage registreres etter runden er over: fikset!
 
 # Tirsdag 28.04.20 - uke 18
+_Alle tilstede_
 - Merget mange branches sammen, nå ligger mesteparten i develop-temp
-- Vi testet spillet hver for oss
+- Vi testet spillet hver for oss, fant noen bugs - ikke kritiske
+- Endret mappestrukturen, gjorde ting mer oversiktlig
 
 # Mandag 04.05.20 - uke 19
-
 
 # Tirsdag 05.05.20 - uke 19
 - Presentasjon
