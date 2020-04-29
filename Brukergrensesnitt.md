@@ -6,8 +6,8 @@
 ### Power down
 | Type  |  Bilde |
 |---|---|
-| Power-down  |  ![power-down](https://user-images.githubusercontent.com/5453010/78570512-5eedfe80-7825-11ea-9127-4ba1792811a9.png)  |
-| Powered-down | ![powered-down](https://user-images.githubusercontent.com/5453010/78570527-644b4900-7825-11ea-9a64-fa93dbc4d52e.png)  |
+| Powered-down  |  ![power-down](https://user-images.githubusercontent.com/5453010/78570512-5eedfe80-7825-11ea-9127-4ba1792811a9.png)  |
+| Powered-on | ![powered-down](https://user-images.githubusercontent.com/5453010/78570527-644b4900-7825-11ea-9a64-fa93dbc4d52e.png)  |
 |  Powering-down | ![powering-down](https://user-images.githubusercontent.com/5453010/78570758-abd1d500-7825-11ea-835a-dcd960a674dc.png)  |
 
 ### Reboots
