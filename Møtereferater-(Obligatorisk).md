@@ -107,7 +107,7 @@ _Alle tilstede_
 
 # Gruppetime 29.04.20 - uke 18
 - Gikk gjennom punktene som skal til presentasjonen
-- Laget readme til presentasjon
+- Laget markdown til presentasjon
 - Ble enige om hvem skal si hva
 
 # Gruppetime 06.05.20 - uke 19
