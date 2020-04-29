@@ -105,7 +105,7 @@ _Alle tilstede_
 - Merget Timer med develop
 - Hjalp Sol med å komme videre med PowerDown.
 
-# Gruppetime 29.04.20 - uke 18
+# 29.04.20 - uke 18
 _Alle tilstede_
 - Gikk gjennom punktene som skal til presentasjonen
 - Laget markdown til presentasjon
