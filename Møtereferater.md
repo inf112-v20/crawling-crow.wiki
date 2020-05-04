@@ -153,6 +153,12 @@ _Alle tilstede_
 - Endret mappestrukturen, gjorde ting mer oversiktlig
 
 # Mandag 04.05.20 - uke 19
+_Alle tilstede_
+- Gikk gjennom stemming av menybakgrunn
+- Gikk gjennom noen bugs
+- Så på presentasjonen til folk
+- Fikset flagg slik at den blir archive marker selv om det ikke er neste flagget
+- La til repair sites som archive marker
 
 # Tirsdag 05.05.20 - uke 19
 - Presentasjon
