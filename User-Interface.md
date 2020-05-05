@@ -1,6 +1,6 @@
 Explaination of the different user interface elements you can find throughout the game.
 
-![gamewindow.png](:/3cb10ae59c664f9996f7895d3cebde0c)
+![gamewindow](https://user-images.githubusercontent.com/5453010/81084930-cc5d7f80-8ef6-11ea-988c-fa6de53ff91c.png)
 
 
 # Main menu
@@ -42,27 +42,27 @@ Waiting until menu if finalized.
 
 # Cards
 ## In hand
-![cardsinhand.png](:/9f54624ed8af4036a2167c13807a7914)
+![cardsinhand](https://user-images.githubusercontent.com/5453010/81084926-cb2c5280-8ef6-11ea-9e1d-bfd62e8eeb02.png)
 These are the cards that you can choose from depending on how damaged your Robot is.
 
 ## In register
-![cardsinregister.png](:/137962b9cc7f41169cc1250c3d1a4dda)
+![cardsinregister](https://user-images.githubusercontent.com/5453010/81084929-cbc4e900-8ef6-11ea-8465-33e46ca594ad.png)
 These are the cards that are in your Robots register when playing a round. It will use one card for each of the 5 phases in the order shown.
 
 
 ## Card types
 | Card   | Function |
 | -------- | ---------- |
-| ![move_1.png](:/2a80da2689754df3a75fd6fa1d1d041b)     | Moves 1 tile     |
-| ![move_2.png](:/01c44a821f2a4f83bb8d86ac68f5efc1) | Moves 2 tiles       |
-| ![move_3.png](:/c3dad6685ad2496dac841f31deeffd9b)     | Moves 3 tiles     |
-| ![rotate_left.png](:/d8d18adcbf25457c8e1f8fce202418bd) | Rotates left on same tile       |
-| ![rotate_right.png](:/3a234476840d4ef393168524e19e8868) | Rotates right on same tile      |
-| ![backup.png](:/32c2ed76d3ac4604afc74f7f87ffe253) | Backs up 1 tile     |
-| ![u_turn.png](:/23d8a80945224cdeb62c7028c6b05216) | Turnes around on same tile       |
+| ![move_1](https://user-images.githubusercontent.com/5453010/81084944-d0899d00-8ef6-11ea-9312-58a95f100b75.png)     | Moves 1 tile     |
+| ![move_2](https://user-images.githubusercontent.com/5453010/81084947-d0899d00-8ef6-11ea-8d8e-08a76bfcccce.png) | Moves 2 tiles       |
+| ![move_3](https://user-images.githubusercontent.com/5453010/81084951-d1223380-8ef6-11ea-8764-34df3d523825.png)     | Moves 3 tiles     |
+| ![rotate_left](https://user-images.githubusercontent.com/5453010/81084954-d1baca00-8ef6-11ea-9a6b-1bdbda3863c3.png) | Rotates left on same tile       |
+| ![rotate_right](https://user-images.githubusercontent.com/5453010/81084956-d1baca00-8ef6-11ea-8bae-5e3e22b5ed02.png) | Rotates right on same tile      |
+| ![backup](https://user-images.githubusercontent.com/5453010/81084917-c9fb2580-8ef6-11ea-8ef1-b462d123bc2f.png) | Backs up 1 tile     |
+| ![u_turn](https://user-images.githubusercontent.com/5453010/81084957-d2536080-8ef6-11ea-942a-b26b690b65b3.png) | Turnes around on same tile       |
 
 # Leaderboard
-![leaderboard.png](:/86a41179cc704de6aa8579545c340c6d)
+![leaderboard](https://user-images.githubusercontent.com/5453010/81084941-cf587000-8ef6-11ea-947b-96dc9345a69a.png)
 This will update when a Robot captures a flag, and the Robot's box will move to the right.
 
-![leaderboard2.png](:/d1a35025183e40a5b6b4e3f2f1e0faf3)
+![leaderboard2](https://user-images.githubusercontent.com/5453010/81084942-cff10680-8ef6-11ea-9f9b-2a6d56b49b4c.png)
