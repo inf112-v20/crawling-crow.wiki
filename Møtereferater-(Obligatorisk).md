@@ -112,9 +112,10 @@ _Alle tilstede_
 - Ble enige om hvem skal si hva
 
 # 06.05.20 - uke 19
-- Fremføringer
-- Siste gruppetime?
-- Frist for å levere oblig 4 på fredag
+_Sigmund ikke tilstede, resten tilstede_
+- Snakket om meny
+- Fortsatte med oblig 4, svarte på fleste spørsmål
+- Thomas skal lage tutorials
 
 # UKE 23
 EKSAMEN - lykke til 💯 🤞 🍀 😆 
