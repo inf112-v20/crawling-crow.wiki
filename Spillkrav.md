@@ -12,7 +12,7 @@
 ### Brett spesifikasjoner
 - [x] spiller annonserer effektnedkoblingsmodusen (powerdown)
 - [x] robot er i effektnedkoblingsmodusen 
-- [ ] aktivere robot fra effektnedkoblingsmodusen
+- [x] aktivere robot fra effektnedkoblingsmodusen
 - [x] samlebånd beveger robot
 - [x] tannhjul roterer robot
 - [x] samlebånd kan rotere robot
