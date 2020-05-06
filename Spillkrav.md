@@ -5,9 +5,10 @@
 - [x] vise spillebrett [#1](https://github.com/inf112-v20/crawling-crow/issues/1)
 - [x] vise robot [#11](https://github.com/inf112-v20/crawling-crow/issues/11)
 - [x] vinne spillet [#27](https://github.com/inf112-v20/crawling-crow/issues/27)
-- [x] avslutte spillet [#28](https://github.com/inf112-v20/crawling-crow/issues/11)
+- [x] avslutte spillet [#28](https://github.com/inf112-v20/crawling-crow/issues/28)
 - [x] spille en runde
 - [x] gjennomføre en fase
+- [x] spille mot AI [#31](https://github.com/inf112-v20/crawling-crow/issues/31)
 
 ### Brett spesifikasjoner
 - [x] spiller annonserer effektnedkoblingsmodusen (powerdown) [#114](https://github.com/inf112-v20/crawling-crow/issues/114)
