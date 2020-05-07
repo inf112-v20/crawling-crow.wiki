@@ -1,10 +1,10 @@
-# Menu Controls
-Use mouse to navigate the menus.
+# Meny
+Bruk musepeker til å navigere i menyen
 
 ![](https://github.com/inf112-v20/crawling-crow/blob/master/documentation/menu.PNG?raw=true)
 
 
-Certain settings can be changed in the menu: 
+Noen elementer i spillet kan endres i menyen. Endre hastighet på spillelementer, eller spill en sang ved å trykke i skjermen. Volum kan justeres ved å dra fuglen fram og tilbake. Volum av bånde musikk og lydeffekter blir justert likt.
 
 ![](https://github.com/inf112-v20/crawling-crow/blob/master/documentation/settings.PNG?raw=true)
 
