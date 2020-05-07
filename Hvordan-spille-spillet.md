@@ -8,9 +8,9 @@ Noen elementer i spillet kan endres i menyen. Endre hastighet på spillelementer
 
 ![](https://github.com/inf112-v20/crawling-crow/blob/master/documentation/settings.PNG?raw=true)
 
-# In-game Controls
+# Kontroll i spillet
 
-Use mouse to navigate the menus.
+Du har 30 sekunder på å velge kort. Bruk musepeker for å velge kortene du ønsker, og trykk på blå knapp for å bekrefte valget.
 
 ![](https://github.com/inf112-v20/crawling-crow/blob/master/documentation/Statusbar.png?raw=true)
 
