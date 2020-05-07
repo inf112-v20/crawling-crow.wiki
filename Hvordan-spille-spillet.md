@@ -30,6 +30,9 @@ Du har 30 sekunder på å velge kort. Bruk musepeker for å velge kortene du øn
 Når man programmérer roboten har man valget om å annonsere "Power down" i den påfølgende runden etter runden med annonsering. For å gjøre dette trykke på `Power symbol`, slik at den endrer seg fra grønn til gul før man bekrefter valg av kort. 
 
 ## Leaderboard
+
+Til venstre i spillvinduet er et leaderboard, som oppdaterer seg etter hvor mange flagg en robot har besøkt. Første robot til å besøke alle flagene, i rett rekkefølge, vinner spillet.
+
 ![](https://github.com/inf112-v20/crawling-crow/blob/master/documentation/leaderboard.png?raw=true)
 
 # Kontrollere i Debug Mode
