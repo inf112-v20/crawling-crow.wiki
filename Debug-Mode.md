@@ -1,3 +1,10 @@
+# Starte spillet i Debug Mode
+Debug Mode er ment for utviklere. For å starte spillet i Debug Mode må man inn i kildekoden og utføre følgende endring:
+- Åpne main/java/roborally/utilities/SettingsUtil.java
+- Endre `DEBUG_MODE` fra `false` til `true`
+
+# ...
+
 -   Bring up your programming cards: <kbd>ENTER</kbd>
 
 ##### Movement
