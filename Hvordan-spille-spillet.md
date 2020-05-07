@@ -31,7 +31,7 @@ Når man programmérer roboten har man valget om å annonsere "Power down" i den
 
 ## Leaderboard
 
-Til venstre i spillvinduet er et leaderboard, som oppdaterer seg etter hvor mange flagg en robot har besøkt. Første robot til å besøke alle flagene, i rett rekkefølge, vinner spillet.
+Til venstre i spillvinduet er et leaderboard, som oppdaterer seg etter hvor mange flagg en robot har besøkt. Første robot til å besøke alle flagene, i riktig rekkefølge, vinner spillet.
 
 ![](https://github.com/inf112-v20/crawling-crow/blob/master/documentation/leaderboard.png?raw=true)
 
