@@ -249,24 +249,19 @@ Det anbefales å sette [Debug Mode](../wiki/Debug_Mode) til `true`
 
 ***
 
+### 17. Endringer i robot teksturer
+Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` eller `false`
 
-
-
-
-
-
-
-#### Robot's Texture changes
 -   Push other `Robot`s ontop of _flags_ to see if their texture changes.
 -   When your `Robot` is ontop of _flags_, check  if their texture changes.
 -   Push other `Robot`s ontop of _hole_ to see if their texture changes.
 -   When your `Robot` is ontop of _hole_, check  if their texture changes.
 
+***
 
+### 18. Samlebånd
+Det anbefales å sette [Debug Mode](../wiki/Debug_Mode) til `true`
 
-
-
-#### Conveyor belt tests
 -   For each direction
     -   For both `Normal conveyor belt` and `Express conveoyer bolt` 
         -   Move a `Robot` onto on a `conveyor belt`, facing that direction
@@ -284,7 +279,11 @@ Det anbefales å sette [Debug Mode](../wiki/Debug_Mode) til `true`
         -   Press <kbd>T</kbd> to force one round (with one single phase)
         -   Verify that the `conveyor belt` moves the `Robot` to next conveyor belt, but does _not_ rotates the `Robot`.
 
-#### Cog tests
+***
+
+### 19. Tannhjul
+Det anbefales å sette [Debug Mode](../wiki/Debug_Mode) til `true`
+
 -   Move a `Robot` onto on a `Clockwise turning cog`
     -   Press <kbd>T</kbd> to force one round (with one single phase)
     -   Verify that the cog rotates the robot clockwise
@@ -292,7 +291,11 @@ Det anbefales å sette [Debug Mode](../wiki/Debug_Mode) til `true`
     -   Press <kbd>T</kbd> to force one round (with one single phase)
     -   Verify that the cog rotates the robot counter-clockwise
 
-#### Programming cards tests
+***
+
+### 20. Programere robot med kort
+Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` eller `false`
+
 -   Press <kbd>ENTER</kbd> to verify that the `programming cards` becomes visible on the screen
 -   Using the cursor, press a `programming card` and verify a visual indication for the cards position in the register
 -   Try to select six `programming cards` and verify that this is not possible
@@ -308,3 +311,8 @@ Det anbefales å sette [Debug Mode](../wiki/Debug_Mode) til `true`
     -   Verify that your robot moves and rotates according to the cards you selected, in order.
     -   Verify that the number of cards on your hand is dependant on your robots health.
     -   Verify that can only play a number of cards equal to the minimum of (5, 9-number of damage tokens)
+
+*** 
+
+### 21. Ledertavle
+Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` eller `false`
