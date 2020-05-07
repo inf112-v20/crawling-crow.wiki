@@ -10,7 +10,9 @@ Det er et par ting som er annerledes når Debug Mode blir kjørt
 
 ## Kontrollere spillet i Debug Mode
 
-### Starte en runde
+### Manipulere faser og runder
+Roborally sin "gameloop" er bygget opp av runder. Hver runde igjennomgår 
+
 For å starte en runde manuelt trykker man på <kbd>ENTER</kbd>. Dette vil dele ut programkort og starte timer. Spillet kjører da som ellers ville gjort fram til alle handlinger i runden er utført. 
 
 ### Manuelt bevege robot
