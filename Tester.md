@@ -1,7 +1,7 @@
-# Automatic tests
-All of our automatic tests can be found in [../src/test/java/roborally](../tree/master/src/test/java/roborally).
+# Automatiske tester
+Alle våre automatiske tester kan bli funnet i: [../src/test/java/roborally](../tree/master/src/test/java/roborally).
 
-# Manual tests (while running the game)
+# Manuelle tester
 #### General tests
 -   When the game has started, verify that pressing <kbd>ESC</kbd> quits the game.
 
