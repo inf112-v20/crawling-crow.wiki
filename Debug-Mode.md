@@ -1,14 +1,14 @@
-# Starte spillet i Debug Mode
+## Starte spillet i Debug Mode
 Debug Mode er ment for utviklere. For å starte spillet i Debug Mode må man inn i kildekoden og utføre følgende endring:
 - Åpne main/java/roborally/utilities/SettingsUtil.java
 - Endre `DEBUG_MODE` fra `false` til `true`
 
-# Hva er annerledes i Debug Mode?
+## Hva er annerledes i Debug Mode?
 Det er et par ting som er annerledes når Debug Mode blir kjørt
 - Det blir printet ut en grov rapport av hva som skjer i konsollen
 - Runder går ikke videre automatisk, så de må startes manuelt 
 
-# Kontrollere spillet i Debug Mode
+## Kontrollere spillet i Debug Mode
 
 ### Starte en runde
 For å starte en runde manuelt trykker man på <kbd>ENTER</kbd>. Dette vil dele ut programkort og starte timer. Spillet kjører da som ellers ville gjort fram til alle handlinger i runden er utført. 
@@ -21,13 +21,10 @@ For å starte en runde manuelt trykker man på <kbd>ENTER</kbd>. Dette vil dele 
 
 ### Skyte lasere
 -   Skyte bare din egen laser: <kbd>F</kbd>
--   Skyte alle roboter sin laser: <kbd>A</kbd>
+-   Skyte alle roboter sin laser: <kbd>G</kbd>
 
-##### Other
+### Other
 -   Force one phase to run, expect programming your robot and movement: <kbd>T</kbd>
+-   Force five phases to run in quick succesion <kbd> E </kbd>
+-   Simulate full round <kbd> SPACE </SPACE>
 -   Force cleanup after a round: <kbd> C </kbd>
--   End game and return to menu: <kbd>W</kbd>
--   Force Register flag: <kbd>SPACE</kbd>
-
-## Fun mode
-Fills the map with robots, otherwise plays like a normal game.
