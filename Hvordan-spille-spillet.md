@@ -1,16 +1,19 @@
-#### Menu Controls
-Use mouse to navigate the menus. Here you can
--   Start a new game
--   Change map
--   Exit the game
+# Menu Controls
+Use mouse to navigate the menus.
+
+![](https://github.com/inf112-v20/crawling-crow/blob/readme/howtoandtests/documentation/menu.PNG?raw=true)
+
 
 Certain settings can be changed in the menu: 
--   Play a song
--   Game volume
--   Set game speed
--   Set laser travel speed
 
-#### In-game Controls
+![](https://github.com/inf112-v20/crawling-crow/blob/readme/howtoandtests/documentation/settings.PNG?raw=true)
+
+# In-game Controls
+
+Use mouse to navigate the menus.
+
+![](https://github.com/inf112-v20/crawling-crow/blob/readme/howtoandtests/documentation/Statusbar.png?raw=true)
+
 -   Open game menu: <kbd>M</kbd>
 -   Quick exit game (rage quit): <kbd>ESC</kbd>
 -   Restart the game: <kbd> R </kbd>
