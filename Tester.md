@@ -76,8 +76,8 @@ Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` elle
     - Trykk `Play a song`
     - **5.1 Verifiser at en sang starer å spille**
 - Start et spill med kart og roboter
-    - **5.2 Verifiser at robotene lager lyd når de beveger seg
-    - **5.3 Verifiser at laserene lager lyd når de avfyres
+    - **5.2 Verifiser at robotene lager lyd når de beveger seg**
+    - **5.3 Verifiser at laserene lager lyd når de avfyres**
     - Legg merke til volum av lydeffekter når roboter beveger og skyter seg. 
     - Åpne menyen
     - Endre på "slider" for volum ved å dra kråken fram eller tilbake
@@ -129,14 +129,14 @@ Dette kan **bare** testes med [Debug Mode](../wiki/Debug_Mode) satt til `true`
 ***
 
 ### 9. Kollisjon med vegger
-Det anbefales å teste [Debug Mode](../wiki/Debug_Mode) satt til `true`
+Det anbefales å sette [Debug Mode](../wiki/Debug_Mode) til `true`
 - Prøv å flytt roboten inn i en alle ulike vegger
    - **9.1 Verifiser at roboten din ikke kan gå igjennom vegger**
 
 ***
 
 ### 10. Gå utenfor spillbrettet
-Det anbefales å teste [Debug Mode](../wiki/Debug_Mode) satt til `true`
+Det anbefales å sette [Debug Mode](../wiki/Debug_Mode) til `true`
 - Prøv å flytt roboten utenfor kartet.
     - Sørg så for at cleanup blir kjørt. Se [Debug Mode](../wiki/Debug_Mode) hvis dette er uklart. 
     - **10.1 Verifiser at en melding kom på skjermen over kartet om at roboten var ødelagt**
@@ -157,7 +157,7 @@ Det anbefales å teste [Debug Mode](../wiki/Debug_Mode) satt til `true`
 ***
 
 ### 11. La en robot skubbe andre roboter
-Det anbefales å teste [Debug Mode](../wiki/Debug_Mode) satt til `true`
+Det anbefales å sette [Debug Mode](../wiki/Debug_Mode) til `true`
 - Start et nytt spill
     - Bruk egen robot til å flytte andre roboter
     - **11.1 Verifiser at din robot kan flytte andre roboter**
@@ -177,16 +177,35 @@ Det anbefales å teste [Debug Mode](../wiki/Debug_Mode) satt til `true`
 
 ***
 
+### 12. Laser montert på vegg/stasjonær laser
+Det anbefales å sette [Debug Mode](../wiki/Debug_Mode) til `true`
+- Prøv å bevege robot inn i en laser montert på vegg
+- **12.1 Verifiser at laser (visuelt) stopper på robot som blokkerer laseren**
+- Beveg roboten ut av laseren
+- **12.2 Verifiser at laseren går tilbake til normal**
+- Bruk en robot til å blokkere en laser
+- Plasser en annen robot slik at laser ville truffet den, dersom ikke en annen robot hadde blokkert
+- Kjør minst én fast og en cleanup mens robotene er plassert slik. Se [Debug Mode](../wiki/Debug_Mode) om det er uklart hvordan.
+- Vent et par sekunder for å være sikker på at cleanup får kjørt.
+- **12.3 Verifiser at det er bare roboten som blokkerer laseren som tar skade** 
+- **12.4 Verifiser at den stasjonære laseren ikke skyter igjennom noen vegg**
+
+***
+
+### 13. Laser avfyrt av robot
+Det anbefales å sette [Debug Mode](../wiki/Debug_Mode) til `true`
+- Prøv å skyte laser i alle fire retninger ut av kartet
+- **13.1 Verifiser at ikke laseren forsvinner ut av kartet. 
+- **13.2 Verifiser at laser ikke skyter igjennom vegger
+- **13.3 Verifiser at laser stopper i roboter
+- **13.4 Verifiser at lasere som skytes i kryss viser begge lasere hele tiden
 
 
-#### Movement test
 
--   Move into a stationary laser and verify that laser stop on the `Robot`.
--   Move out of a stationary laser and verify that laser reappears if the `Robot` was blocking it.
 
-#### Robot's State changes
--   Check that you can push another `Robot` out of the map, `Robot` should be destroyed.
--   Check that you can push another `Robot` into holes, `Robot` should be destroyed.
+
+
+
 -   Check that you can push another `Robot` onto flags and force check flag positions, <kbd>SPACE</kbd>. The `Robot` 
 should now have updated its number of visited flags.
 
@@ -196,11 +215,7 @@ should now have updated its number of visited flags.
 -   Push other `Robot`s ontop of _hole_ to see if their texture changes.
 -   When your `Robot` is ontop of _hole_, check  if their texture changes.
 
-#### Laser tests
-Please see the [controls for combat](https://github.com/inf112-v20/crawling-crow/wiki/Hvordan-spille-spillet)
--   Check if lasers fire when looking in all four directions by pressing <kbd>F</kbd>. 
--   Check if laser stops on `Robot`s and walls.
--   Check that lasers cross each other fine.
+
 
 #### Rebooting and archive marker test
 -   When a `Robot` is destroyed, it should reboot to `archiveMarker`.
