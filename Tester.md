@@ -93,7 +93,13 @@ Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` elle
         - Hvor raskt spillet oppdaterer robotene
         - Hvor raskt lasere reiser over brettet
     - Åpne menyen
-    - 
+    - Utforske de ulike alternativene til `Game Speed`: `normal`, `fast`, `fastest`
+        - For hver av dem, gå tilbake til spillet
+        - **6.1 Verifiser at hastigheten på hvor raskt spillet oppdaterer roboter endrer seg i henhold til valg av `Game Speed`**
+    - Åpne menyen igjen
+    - Utforske de ulike alternativene til `Laser Speed`: `slow`, `normal`, `fast`
+        - For hver av dem, gå tilbake til spillet
+        - **6.2 Verifiser at hastigheten på hvor raskt laser beveger seg endrer seg i henhold til valg av `Laser Speed`**
 
 #### Optional settings tests
 -   Change "Game Speed", verify that a round is played faster or slower, depending on your choice.
