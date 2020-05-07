@@ -23,5 +23,5 @@ Use your cursor to select the programming cards you wish to place in your regist
 simply click on it again. Press "Done" when you are happy with your selection of cards.
 
 # Debug Controls
-For debugging see [Debug Mode](../Debug-Mode)
+For debugging see [Debug Mode](../wiki/Debug-Mode)
 
