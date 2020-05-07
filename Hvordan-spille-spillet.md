@@ -18,13 +18,11 @@ Use mouse to navigate the menus.
 -   Quick exit game (rage quit): <kbd>ESC</kbd>
 -   Restart the game: <kbd> R </kbd>
 
-
-
-##### Program robot
+### Program robot
 Use your cursor to select the programming cards you wish to place in your register. If you wish to deselect a card, 
 simply click on it again. Press "Done" when you are happy with your selection of cards.
 
-#### Debug Controls
+# Debug Controls
 -   Bring up your programming cards: <kbd>ENTER</kbd>
 
 ##### Movement
