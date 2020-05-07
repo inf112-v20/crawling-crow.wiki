@@ -6,13 +6,13 @@ Use mouse to navigate the menus.
 
 Certain settings can be changed in the menu: 
 
-![](https://github.com/inf112-v20/crawling-crow/blob/readme/howtoandtests/documentation/settings.PNG?raw=true)
+![](https://github.com/inf112-v20/crawling-crow/blob/master/documentation/settings.PNG?raw=true)
 
 # In-game Controls
 
 Use mouse to navigate the menus.
 
-![](https://github.com/inf112-v20/crawling-crow/blob/readme/howtoandtests/documentation/Statusbar.png?raw=true)
+![](https://github.com/inf112-v20/crawling-crow/blob/master/documentation/Statusbar.png?raw=true)
 
 -   Open game menu: <kbd>M</kbd>
 -   Quick exit game (rage quit): <kbd>ESC</kbd>
