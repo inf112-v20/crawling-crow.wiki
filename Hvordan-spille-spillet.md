@@ -1,7 +1,7 @@
 # Menu Controls
 Use mouse to navigate the menus.
 
-![](https://github.com/inf112-v20/crawling-crow/blob/readme/howtoandtests/documentation/menu.PNG?raw=true)
+![](https://github.com/inf112-v20/crawling-crow/blob/master/documentation/menu.PNG?raw=true)
 
 
 Certain settings can be changed in the menu: 
