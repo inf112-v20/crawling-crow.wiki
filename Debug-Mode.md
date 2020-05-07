@@ -1,4 +1,5 @@
 For [_manuelle tester_](../wiki/Tester), se egen wikiside.
+
 For [_generelle kontroller_](../wiki/Hvordan-spille-spillet), se egen wikiside.
 
 ## Starte spillet i Debug Mode
