@@ -86,7 +86,7 @@ Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` elle
 
 ***
 
-### 6. Test valgfri instillinger
+### 6. Spillhastighet
 Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` eller `false`
 - Start et spill med kart og roboter
     - Spill en runde og legg merke til:
@@ -100,6 +100,23 @@ Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` elle
     - Utforske de ulike alternativene til `Laser Speed`: `slow`, `normal`, `fast`
         - For hver av dem, gå tilbake til spillet
         - **6.2 Verifiser at hastigheten på hvor raskt laser beveger seg endrer seg i henhold til valg av `Laser Speed`**
+
+***
+
+### 7. Endre navn
+Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` eller `false`
+- I spillets meny, trykk i tekstboksen hvor det står `Change name`
+    - Skriv inn et valgfritt navn
+    - Trykk `Start New Game`
+    - **7.1 Verifiser i leaderboarden at roboten du kontrollerer har navnet du valgte**
+    - Åpne menyen igjen
+    - Skriv inn et annet navn
+    - Trykk `Continue`
+    - **7.2 Verifiser at navnet ikke endrer seg fra det første navnet**
+    - Åpne menyen igjen
+    - Skriv inn et annet navn
+    - Start opp et nytt spill
+    - **7.3 Verifiser i leaderboarden at roboten du kontrollerer har navnet du valgte sist**
 
 #### Optional settings tests
 -   Change "Game Speed", verify that a round is played faster or slower, depending on your choice.
