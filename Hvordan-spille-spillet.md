@@ -8,15 +8,27 @@ Noen elementer i spillet kan endres i menyen. Endre hastighet på spillelementer
 
 ![](https://github.com/inf112-v20/crawling-crow/blob/master/documentation/settings.PNG?raw=true)
 
-# Kontroll i spillet
+I undermenyen for å velge kart, klikk de hvite pilsymbolene for å bla igjennom kartene, og trykk `Pick this map` for velge et kart.
 
-Du har 30 sekunder på å velge kort. Bruk musepeker for å velge kortene du ønsker, og trykk på blå knapp for å bekrefte valget.
+![](https://github.com/inf112-v20/crawling-crow/blob/master/documentation/choosemap.png?raw=true)
+
+***
+# Kontroll i spillet
 
 ![](https://github.com/inf112-v20/crawling-crow/blob/master/documentation/Statusbar.png?raw=true)
 
+Via tastaturet har man følgende funksjonalitet tilgjengelig:
 -   Open game menu: <kbd>M</kbd>
 -   Quick exit game (rage quit): <kbd>ESC</kbd>
 -   Restart the game: <kbd> R </kbd>
+
+## Programmere robot
+
+Du har 30 sekunder på å velge kort. Bruk musepeker for å velge kortene du ønsker, og trykk på blå knapp for å bekrefte valget.
+
+
+
+
 
 ### Program robot
 Use your cursor to select the programming cards you wish to place in your register. If you wish to deselect a card, 
