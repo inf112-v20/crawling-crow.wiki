@@ -1,4 +1,4 @@
-For _manuelle_ tester, se egen wikiside.
+For [_manuelle tester_](../wiki/Tester), se egen wikiside.
 
 ## Starte spillet i Debug Mode
 Debug Mode er ment for utviklere. For å starte spillet i Debug Mode må man inn i kildekoden og utføre følgende endring:
