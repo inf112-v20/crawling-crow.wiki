@@ -8,130 +8,133 @@ Testene er nummerert.
 
 ### 1. Avslutt spillet
 Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` eller `false`
--   Når du er i menyen til spillet, trykk `Exit Game` med musepekeren. 
-    -   **1.1 Verifiser at spillet avsluttes**
--   Når du er i selve spillet, trykk <kbd>ESC</kbd>
-    -   **1.2 Verifiser at spillet avsluttes**
+- Gå inn i menyen til spillet
+- Trykk `Exit Game` med musepekeren. 
+- **1.1 Verifiser at spillet avsluttes**
+- Når du er i selve spillet, trykk <kbd>ESC</kbd>
+- **1.2 Verifiser at spillet avsluttes**
+
 ***
 
 ### 2. Åpne menyen etter spillet har startet
 Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` eller `false`
--   Når du er i selve spillet og _timeren teller ned_
-    - trykk <kbd>M</kbd> for å åpne menyen. 
-    - **2.1 Verifiser at menyen åpnes**
-    - Trykk så `Continue` for å gå tilbake til spillet.
-    - **2.2 Verifiser at timeren stopper opp når du er i menyen**
--   Når du er i selve spillet og _robotene er i ferd med å utføre en runde_
-    - trykk <kbd>M</kbd> for å åpne menyen. 
-    - **2.3 Verifiser at menyen åpnes**
-    - Trykk så `Continue` for å gå tilbake til spillet.
-    - **2.4 Verifiser at `Continue` bringer deg tilbake til spillet**
-    - **2.5 Verifiser at robotene ikke har beveget seg siden du gikk inn i menyen**
+- Når du er i selve spillet og _timeren teller ned_
+- Trykk <kbd>M</kbd> for å åpne menyen. 
+- **2.1 Verifiser at menyen åpnes**
+- Trykk så `Continue` for å gå tilbake til spillet.
+- **2.2 Verifiser at timeren stopper opp når du er i menyen**
+- Når du er i selve spillet og _robotene er i ferd med å utføre en runde_
+- Trykk <kbd>M</kbd> for å åpne menyen. 
+- **2.3 Verifiser at menyen åpnes**
+- Trykk så `Continue` for å gå tilbake til spillet.
+- **2.4 Verifiser at `Continue` bringer deg tilbake til spillet**
+- **2.5 Verifiser at robotene ikke har beveget seg siden du gikk inn i menyen**
 
 ***
 
 ### 3. Start et nytt spill
 Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` eller `false`
--   Når du ser menyen første gang, trykk 'Start New Game'. 
-    - **3.1 Verifiser at et nytt spillbrett med roboter er klar**
-    - Dersom `Debug Mode = false`
-        - **3.2 Verifiser at spiller automatisk få utdelt kort og timer starter**
-    - Dersom `Debug Mode = true`
-        - Da skjer ikke så mye mer. Se ev. [Debug Mode](../wiki/Debug_Mode)
--   Etter du har startet første spill
-    -   La spillet utfører en halv runde
-    -   Trykk <kbd>M</kbd> for å åpne menyen
-    -   Trykk `Start New Game` for å starte et nytt spill
-    -   **3.3 Verifiser at du får spørsmål om å avslutte eksisternde spill**
-    -   **3.4 Verifiser at du får svaralternativ til foregående spørsmål, `Yes` og `No`**
-    -   Trykk `Yes` for avslutte aktivt spill
-    -   Trykk nok en gang på `Start New Game`. 
-        - **3.5 Verifiser at et nytt spill starter**
-        - Trykk <kbd>ENTER</kbd> for å dele ut kort
-        - Velg noen kort og trykk OK
-        - **3.6 Verifiser at hele runden spiller med alle 5 faser**
+- Når du ser menyen første gang, trykk 'Start New Game'. 
+- **3.1 Verifiser at et nytt spillbrett med roboter er klar**
+- Dersom `Debug Mode = false`
+    - **3.2 Verifiser at spiller automatisk få utdelt kort og timer starter**
+- Dersom `Debug Mode = true`
+    - Da skjer ikke så mye mer. Se ev. [Debug Mode](../wiki/Debug_Mode)
+- Etter du har startet første spill
+- La spillet utfører en halv runde
+- Trykk <kbd>M</kbd> for å åpne menyen
+- Trykk `Start New Game` for å starte et nytt spill
+- **3.3 Verifiser at du får spørsmål om å avslutte eksisternde spill**
+- **3.4 Verifiser at du får svaralternativ til foregående spørsmål, `Yes` og `No`**
+- Trykk `Yes` for avslutte aktivt spill
+- Trykk nok en gang på `Start New Game`. 
+- **3.5 Verifiser at et nytt spill starter**
+- Trykk <kbd>ENTER</kbd> for å dele ut kort
+- Velg noen kort og trykk OK
+- **3.6 Verifiser at hele runden spiller med alle 5 faser**
 
 ***
 
 ### 4. Bytt kart
 Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` eller `false`
 - Når du er i menyen første gang du starter applikasjonen
-    - Trykk `Change Map`
-    - **4.1 Verifiser at du blir brakt til en meny som lar deg velge kart**
-    - Bruk musepeker til å klikke på symbolene for å bla igjennom kart
-    - For hvert kart:
-        - Trykk `Pick This Map`
-        - **4.2 Verifiser at du havner tilbake til menyen**
-        - Trykk `Start New Game`
-        - **4.3 Verifiser at et nytt spill starter, med et kartet du valgte**
-        - Trykk <kbd>M</kbd> for å åpne menyen
-        - Trykk `Change Map` for å komme tilbake til hvor du endrer kart
-        - Fortsett samme syklus til alle kart er testet.
-        
+- Trykk `Change Map`
+- **4.1 Verifiser at du blir brakt til en meny som lar deg velge kart**
+- Bruk musepeker til å klikke på symbolene for å bla igjennom kart
+- For hvert kart:
+    - Trykk `Pick This Map`
+    - **4.2 Verifiser at du havner tilbake til menyen**
+    - Trykk `Start New Game`
+    - **4.3 Verifiser at et nytt spill starter, med et kartet du valgte**
+    - Trykk <kbd>M</kbd> for å åpne menyen
+    - Trykk `Change Map` for å komme tilbake til hvor du endrer kart
+    - Fortsett samme syklus til alle kart er testet.
+    
 ***
 
 ### 5. Lydtester
 Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` eller `false`
 - Når du er i menyen
-    - Trykk `Play a song`
-    - **5.1 Verifiser at en sang starer å spille**
+- Trykk `Play a song`
+- **5.1 Verifiser at en sang starer å spille**
 - Start et spill med kart og roboter
-    - **5.2 Verifiser at robotene lager lyd når de beveger seg**
-    - **5.3 Verifiser at laserene lager lyd når de avfyres**
-    - Legg merke til volum av lydeffekter når roboter beveger og skyter seg. 
-    - Åpne menyen
-    - Endre på "slider" for volum ved å dra kråken fram eller tilbake
-    - Trykk `Continue` for å gå tilbake til spillet
-    - **5.4 Verifiser at volumet endret seg i henhold til hvordan du endret volumslider**
+- **5.2 Verifiser at robotene lager lyd når de beveger seg**
+- **5.3 Verifiser at laserene lager lyd når de avfyres**
+- Legg merke til volum av lydeffekter når roboter beveger og skyter seg. 
+- Åpne menyen
+- Endre på "slider" for volum ved å dra kråken fram eller tilbake
+- Trykk `Continue` for å gå tilbake til spillet
+- **5.4 Verifiser at volumet endret seg i henhold til hvordan du endret volumslider**
 
 ***
 
 ### 6. Spillhastighet
 Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` eller `false`
 - Start et spill med kart og roboter
-    - Spill en runde og legg merke til:
-        - Hvor raskt spillet oppdaterer robotene
-        - Hvor raskt lasere reiser over brettet
-    - Åpne menyen
-    - Utforske de ulike alternativene til `Game Speed`: `normal`, `fast`, `fastest`
-        - For hver av dem, gå tilbake til spillet
-        - **6.1 Verifiser at hastigheten på hvor raskt spillet oppdaterer roboter endrer seg i henhold til valg av `Game Speed`**
-    - Åpne menyen igjen
-    - Utforske de ulike alternativene til `Laser Speed`: `slow`, `normal`, `fast`
-        - For hver av dem, gå tilbake til spillet
-        - **6.2 Verifiser at hastigheten på hvor raskt laser beveger seg endrer seg i henhold til valg av `Laser Speed`**
+- Spill en runde og legg merke til:
+    - Hvor raskt spillet oppdaterer robotene
+    - Hvor raskt lasere reiser over brettet
+- Åpne menyen
+- Utforske de ulike alternativene til `Game Speed`: `normal`, `fast`, `fastest`
+    - For hver av dem, gå tilbake til spillet
+    - **6.1 Verifiser at hastigheten på hvor raskt spillet oppdaterer roboter endrer seg i henhold til valg av `Game Seed`**
+- Åpne menyen igjen
+- Utforske de ulike alternativene til `Laser Speed`: `slow`, `normal`, `fast`
+    - For hver av dem, gå tilbake til spillet
+    - **6.2 Verifiser at hastigheten på hvor raskt laser beveger seg endrer seg i henhold til valg av `Laser Speed`**
 
 ***
 
 ### 7. Endre navn
 Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` eller `false`
-- I spillets meny, trykk i tekstboksen hvor det står `Change name`
-    - Skriv inn et valgfritt navn
-    - Trykk `Start New Game`
-    - **7.1 Verifiser i leaderboarden at roboten du kontrollerer har navnet du valgte**
-    - Åpne menyen igjen
-    - Skriv inn et annet navn
-    - Trykk `Continue`
-    - **7.2 Verifiser at navnet ikke endrer seg fra det første navnet**
-    - Åpne menyen igjen
-    - Skriv inn et annet navn
-    - Start opp et nytt spill
-    - **7.3 Verifiser i leaderboarden at roboten du kontrollerer har navnet du valgte sist**
+- Gå til spillets meny 
+- Trykk i tekstboksen hvor det står `Change name`
+- Skriv inn et valgfritt navn
+- Trykk `Start New Game`
+- **7.1 Verifiser i leaderboarden at roboten du kontrollerer har navnet du valgte**
+- Åpne menyen igjen
+- Skriv inn et annet navn
+- Trykk `Continue`
+- **7.2 Verifiser at navnet ikke endrer seg fra det første navnet**
+- Åpne menyen igjen
+- Skriv inn et annet navn
+- Start opp et nytt spill
+- **7.3 Verifiser i leaderboarden at roboten du kontrollerer har navnet du valgte sist**
 
 ***
 
 ### 8. Bevege roboten med tastaturet
 Dette kan **bare** testes med [Debug Mode](../wiki/Debug_Mode) satt til `true`
 - Start et nytt spill
-    - **8.1 Verifiser at roboten beveger seg etter piltastene, som beskrevet i [Debug Mode](../wiki/Debug_Mode)**
-    - **8.2 Verifiser at roboten beveger seg etter WASD, som beskrevet i [Debug Mode](../wiki/Debug_Mode)**
+- **8.1 Verifiser at roboten beveger seg etter piltastene, som beskrevet i [Debug Mode](../wiki/Debug_Mode)**
+- **8.2 Verifiser at roboten beveger seg etter WASD, som beskrevet i [Debug Mode](../wiki/Debug_Mode)**
 
 ***
 
 ### 9. Kollisjon med vegger
 Det anbefales å sette [Debug Mode](../wiki/Debug_Mode) til `true`
 - Prøv å flytt roboten inn i en alle ulike vegger
-   - **9.1 Verifiser at roboten din ikke kan gå igjennom vegger**
+- **9.1 Verifiser at roboten din ikke kan gå igjennom vegger**
 
 ***
 
@@ -242,7 +245,7 @@ Det anbefales å sette [Debug Mode](../wiki/Debug_Mode) til `true`
 - **16.1 Verifiser at ikke laseren forsvinner ut av kartet**
 - **16.2 Verifiser at laser ikke skyter igjennom vegger**
 - **16.3 Verifiser at laser stopper i roboter**
-- **16.4 Verifiser at lasere som skytes i kryss viser begge lasere hele tiden**
+- **16.4 Verifiser at lasere som skytes i kryss viser begge lasere**
 
 ***
 
