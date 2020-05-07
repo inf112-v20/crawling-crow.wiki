@@ -118,26 +118,71 @@ Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` elle
     - Start opp et nytt spill
     - **7.3 Verifiser i leaderboarden at roboten du kontrollerer har navnet du valgte sist**
 
-#### Optional settings tests
--   Change "Game Speed", verify that a round is played faster or slower, depending on your choice.
--   Change "Laser Speed", verify that lasers move faster or slower, depending on your choice.
+***
 
-#### FunMode tests
--   In the menu, Start New Game with "FunMode" set it to "On". Verify that board is filled with robots.
--   Start New Game with "FunMode" set it to "On", when already in a normal Game. Verify that board is filled with robots.
--   Start New Game with "FunMode" set it to "Off", when already in a FunMode Game. Verify that board has 8 robots.
--   A FunMode game should run as normal, only difference being many more robots. 
+### 8. Bevege roboten med tastaturet
+Dette kan **bare** testes med [Debug Mode](../wiki/Debug_Mode) satt til `true`
+- Start et nytt spill
+    - **8.1 Verifiser at roboten beveger seg etter piltastene, som beskrevet i [Debug Mode](../wiki/Debug_Mode)**
+    - **8.2 Verifiser at roboten beveger seg etter WASD, som beskrevet i [Debug Mode](../wiki/Debug_Mode)**
+
+***
+
+### 9. Kollisjon med vegger
+Det anbefales å teste [Debug Mode](../wiki/Debug_Mode) satt til `true`
+- Prøv å flytt roboten inn i en alle ulike vegger
+   - **9.1 Verifiser at roboten din ikke kan gå igjennom vegger**
+
+***
+
+### 10. Gå utenfor spillbrettet
+Det anbefales å teste [Debug Mode](../wiki/Debug_Mode) satt til `true`
+- Prøv å flytt roboten utenfor kartet.
+    - Sørg så for at cleanup blir kjørt. Se [Debug Mode](../wiki/Debug_Mode) hvis dette er uklart. 
+    - **10.1 Verifiser at en melding kom på skjermen over kartet om at roboten var ødelagt**
+    - **10.2 Verifiser at roboten kommer tilbake på kartet (til archive)**
+    - **10.3 Verifiser at en reboot ble brukt**
+    - Gå utenfor brettet til alle reboot er brukt opp
+    - Gå så utenfor brettet en gang til
+    - **10.4 Verifiser at spillet stopper**
+    - **10.5 Verifiser at en melding sier at du tapte spillet**
+    - **10.6 Verifiser at muligheter dukker opp: Symboler for å `restarte` eller `avslutte`** 
+    - Trykk på symbolet for `restart`
+    - **10.7 Verifiser at et nytt spill starter**
+    - Tap spillet nok en gang
+    - Trykk på symbolet for `avslutt`
+    - **10.8 Verifiser at du blir returnet til menyen**
+    - **10.9 Verifiser at det ikke er mulig å trykke `Continue`**
+
+***
+
+### 11. La en robot skubbe andre roboter
+Det anbefales å teste [Debug Mode](../wiki/Debug_Mode) satt til `true`
+- Start et nytt spill
+    - Bruk egen robot til å flytte andre roboter
+    - **11.1 Verifiser at din robot kan flytte andre roboter**
+    - Spill noen runder, bruk gjerne skubbing til å posisjonere roboter
+    - **11.2 Verifiser at andre roboter kan flytte hverandre, også din robot**
+    - Finn et strekk uten vegger. 
+    - Still opp flere roboter på rad
+    - Prøv å skubbe alle disse robotene samtidig
+    - **11.3 Verifiser at det er mulig å skubbe flere roboter samtidig**
+    - Prøv å skubbe en robot inn i en vegg
+    - **11.4 Verifiser at roboter ikke kan skubbes inn i en vegg**
+    - **11.5 Verifiser at det er mulig å skubbe roboter utenfor kartet**
+    - Sørg for at en cleanup blir kjørt. Se [Debug Mode](../wiki/Debug_Mode) hvis dette er uklart. 
+    - **11.6 Verifiser at roboter som ble slubbet utenfor kommer tilbake på archive marker**
+    - Skubbe samme robot utenfor kartet 4 ganger
+    - **11.7 Verifiser at roboten ikke kommer tilbake når cleanup blir kjørt**
+
+***
+
+
 
 #### Movement test
-Please see the [controls for movement](https://github.com/inf112-v20/crawling-crow/wiki/Hvordan-spille-spillet). 
--   Check that `Robot` moves as expected with arrow keys
--   Push other `Robot`s around.
--   Check that your `Robot` cannot go outside game board (This will be changed later, because of the game rules).
--   Move `Robot` into wall to see if collision works.
+
 -   Move into a stationary laser and verify that laser stop on the `Robot`.
 -   Move out of a stationary laser and verify that laser reappears if the `Robot` was blocking it.
--   Push `Robot`s into walls to see if collision works.
--   Push `Robot`s outside of game bord, to see if they go outside
 
 #### Robot's State changes
 -   Check that you can push another `Robot` out of the map, `Robot` should be destroyed.
