@@ -3,11 +3,17 @@ Debug Mode er ment for utviklere. For å starte spillet i Debug Mode må man inn
 - Åpne main/java/roborally/utilities/SettingsUtil.java
 - Endre `DEBUG_MODE` fra `false` til `true`
 
-# ...
+# Hva er annerledes i Debug Mode?
+Det er et par ting som er annerledes når Debug Mode blir kjørt
+- Det blir printet ut en grov rapport av hva som skjer i konsollen
+- Runder går ikke videre automatisk, så de må startes manuelt 
 
--   Bring up your programming cards: <kbd>ENTER</kbd>
+# Kontrollere spillet i Debug Mode
 
-##### Movement
+## Starte en runde
+For å starte en runde manuelt trykker man på <kbd>ENTER</kbd>. Dette vil dele ut programkort og starte timer. Spillet kjører da som ellers ville gjort fram til alle handlinger i runden er utført. 
+
+## Manuelt bevege robot
 -   Forward: <kbd>&#8593;</kbd>
 -   Backward: <kbd>&#8595;</kbd>
 -   Turn left: <kbd>&#8592;</kbd>
