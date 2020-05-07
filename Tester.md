@@ -1,5 +1,5 @@
 # Automatic tests
-All of our automatic tests can be found in `src/test/java/roborally`.
+All of our automatic tests can be found in [../src/test/java/roborally](../tree/master/src/test/java/roborally).
 
 # Manual tests (while running the game)
 #### General tests
