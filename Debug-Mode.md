@@ -10,18 +10,18 @@ Det er et par ting som er annerledes når Debug Mode blir kjørt
 
 # Kontrollere spillet i Debug Mode
 
-## Starte en runde
+### Starte en runde
 For å starte en runde manuelt trykker man på <kbd>ENTER</kbd>. Dette vil dele ut programkort og starte timer. Spillet kjører da som ellers ville gjort fram til alle handlinger i runden er utført. 
 
-## Manuelt bevege robot
+### Manuelt bevege robot
 -   Framover: <kbd>&#8593;</kbd> eller <kbd>W</kbd>
 -   Bakover: <kbd>&#8595;</kbd> eller <kbd>S</kbd>
 -   Roter til venstre: <kbd>&#8592;</kbd> eller <kbd>A</kbd>
 -   Roter til høyre: <kbd>&#8594;</kbd> eller <kbd>D</kbd>
 
-##### Combat
--   Fire your laser: <kbd>F</kbd>
--   Fire everyone's lasers: <kbd>A</kbd>
+### Skyte lasere
+-   Skyte bare din egen laser: <kbd>F</kbd>
+-   Skyte alle roboter sin laser: <kbd>A</kbd>
 
 ##### Other
 -   Force one phase to run, expect programming your robot and movement: <kbd>T</kbd>
