@@ -249,17 +249,36 @@ Det anbefales å sette [Debug Mode](../wiki/Debug_Mode) til `true`
 
 ***
 
-### 17. Endringer i robot teksturer
+### 17. Endringer i robot tekstur når robot går på flagg
 Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` eller `false`
 
--   Push other `Robot`s ontop of _flags_ to see if their texture changes.
--   When your `Robot` is ontop of _flags_, check  if their texture changes.
--   Push other `Robot`s ontop of _hole_ to see if their texture changes.
--   When your `Robot` is ontop of _hole_, check  if their texture changes.
+- Plasser din robot på et flag
+- Sørg for at minst en fase blir kjørt
+- **17.1 Verifiser at teksturen på roboten din endrer seg
+- Skubb en annen robot på et flag
+- Sørg for at minst en fase blir kjørt
+- **17.2 Verifiser at teksturen på den roboten som er flagget endrer seg
 
 ***
 
-### 18. Samlebånd
+### 18. Animasjon når robot faller i hullet
+Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` eller `false`
+
+- Denne animasjonen kommer bare hvis man havner i hullet ved å spille en fullverdig runde
+- Hvis `Debug Mode = true`
+    - Flytt robot nær hullet
+    - Trykk <kdb>ENTER</kbd> for å få kort utdelt
+    - Programmér robot slik at den går i hullet
+- Hvis `Debug Mode = false`
+    - Programmér robot hver runde slik den går i hullet til slutt
+- Uansett hvilke måte man kom dit:
+- **18.1 Verifiser at roboten din får en animasjon av at den faller ned i hullet**
+- Tilsvarende skubb en annen robot ned i et hull
+- **18.2 Verifiser at den andre roboten får en animasjon av at den faller ned i hullet**
+
+***
+
+### 19. Samlebånd
 Det anbefales å sette [Debug Mode](../wiki/Debug_Mode) til `true`
 
 -   For each direction
@@ -281,7 +300,7 @@ Det anbefales å sette [Debug Mode](../wiki/Debug_Mode) til `true`
 
 ***
 
-### 19. Tannhjul
+### 20. Tannhjul
 Det anbefales å sette [Debug Mode](../wiki/Debug_Mode) til `true`
 
 -   Move a `Robot` onto on a `Clockwise turning cog`
@@ -293,7 +312,7 @@ Det anbefales å sette [Debug Mode](../wiki/Debug_Mode) til `true`
 
 ***
 
-### 20. Programere robot med kort
+### 21. Programere robot med kort
 Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` eller `false`
 
 -   Press <kbd>ENTER</kbd> to verify that the `programming cards` becomes visible on the screen
@@ -314,5 +333,5 @@ Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` elle
 
 *** 
 
-### 21. Ledertavle
+### 22. Ledertavle
 Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` eller `false`
