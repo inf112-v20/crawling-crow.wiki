@@ -1,5 +1,5 @@
 # Meny
-Bruk musepeker til å navigere i menyen
+Bruk musepeker til å navigere i menyen. Du kan endre navn på roboten du styrer ved å fylle in tekstfeltet `Change name`.
 
 ![](https://github.com/inf112-v20/crawling-crow/blob/master/documentation/menu.PNG?raw=true)
 
