@@ -26,13 +26,8 @@ Via tastaturet har man følgende funksjonalitet tilgjengelig:
 
 Du har 30 sekunder på å velge kort. Bruk musepeker for å velge kortene du ønsker, og trykk på blå knapp for å bekrefte valget.
 
-
-
-
-
-### Program robot
-Use your cursor to select the programming cards you wish to place in your register. If you wish to deselect a card, 
-simply click on it again. Press "Done" when you are happy with your selection of cards.
+## Annonsér "Power Down"
+Når man programmérer roboten har man valget om å annonsere "Power down" i den påfølgende runden etter runden med annonsering. For å gjøre dette trykke på `Power symbol`, slik at den endrer seg fra grønn til gul før man bekrefter valg av kort. 
 
 # Debug Controls
 For debugging see [Debug Mode](../wiki/Debug-Mode)
