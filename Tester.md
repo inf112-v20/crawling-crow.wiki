@@ -25,36 +25,41 @@ Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` elle
     - trykk <kbd>M</kbd> for å åpne menyen. 
     - **2.3 Verifiser at menyen åpnes**
     - Trykk så `Continue` for å gå tilbake til spillet.
-    - **2.4 Verifiser at robotene stopper opp når du er i menyen**
+    - **2.4 Verifiser at `Continue` bringer deg tilbake til spillet**
+    - **2.5 Verifiser at robotene ikke har beveget seg siden du gikk inn i menyen**
 
 ***
 
-### Start et nytt spill
+### 3. Start et nytt spill
 Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` eller `false`
 -   Når du ser menyen første gang, trykk 'Start New Game'. 
-    - **Verifiser at et nytt spillbrett med roboter er klar**
-    - NOTE:
-        - Dersom `Debug Mode = false`, da vil spiller automatisk få utdelt kort og timer vil starte
-        - Dersom `Debug Mode = true`, se [Debug Mode](../wiki/Debug_Mode) for hva man eventuelt kan gjøre videre.
+    - **3.1 Verifiser at et nytt spillbrett med roboter er klar**
+    - Dersom `Debug Mode = false`
+        - **3.2 Verifiser at spiller automatisk få utdelt kort og timer starter**
+    - Dersom `Debug Mode = true`
+        - Da skjer ikke så mye mer. Se ev. [Debug Mode](../wiki/Debug_Mode)
 -   Etter du har startet første spill
     -   La spillet utfører en halv runde
     -   Trykk <kbd>M</kbd> for å åpne menyen
     -   Trykk `Start New Game` for å starte et nytt spill
+    -   **3.3 Verifiser at du får spørsmål om å avslutte eksisternde spill**
+    -   **3.4 Verifiser at du får svaralternativ til foregående spørsmål, `Yes` og `No`**
     -   Trykk `Yes` for avslutte aktivt spill
     -   Trykk nok en gang på `Start New Game`. 
-        - **Verifiser at da skal et nytt spill starte**
+        - **3.5 Verifiser at da skal et nytt spill starte**
         - Trykk <kbd>ENTER</kbd> for å dele ut kort
         - Velg noen kort og trykk OK
-        - **Verifiser at hele runden spiller**
+        - **3.6 Verifiser at hele runden spiller med alle 5 faser**
 
-### General tests 
--   Set [Debug Mode](../wiki/Debug_Mode) to either true or false
--   When the game has started, verify that pressing <kbd>ESC</kbd> quits the game.
+***
+
+### 4. Bytt kart
+Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` eller `false`
+
+
 
 #### Menu tests
--   Verify that "Start New Game" starts a new game
--   When in a game, press <kbd>M</kbd> and verify that menu is visible again
--   When looking at the menu, during a game, verify that clicking "continue" will return to the game
+
 -   Use cursor to click "Change Map" in the Menu, verify that "change map"-section is visible
 -   Use cursor to click on arrows to look at different maps. Verify that visible map changes
 -   In "Change map", decide a map, use cursor to click "Pick this map", and start the game. Verify that the selected map is used for the new game
