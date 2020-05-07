@@ -2,7 +2,41 @@
 Alle våre automatiske tester kan bli funnet i: [../src/test/java/roborally](../tree/master/src/test/java/roborally).
 
 # Manuelle tester
-#### General tests
+
+***
+
+#### Avslutt spillet
+Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` eller `false`
+-   Når du er i menyen til spillet, trykk `Exit Game` med musepekeren. Da skal spillet avsluttes.
+-   Når du er i selve spillet, trykk <kbd>ESC</kbd>. Da skal spillet avsluttes.
+
+***
+
+#### Åpne menyen etter spillet har startet
+Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` eller `false`
+-   Når du er i selve spillet, trykk <kbd>M</kbd> for å åpne menyen. Da skal menyen åpnes.
+    - Trykk så `Continue` for å gå tilbake til spillet.
+    - Verifiser også at spillet stopper opp når du er i menyen
+- Test forrige punkt: 
+    - både når timeren teller ned
+    - og når robotene utfører en runde. 
+
+***
+
+#### Start et nytt spill
+Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` eller `false`
+-   Når du ser menyen første gang, trykk 'Start New Game'. Da skal et nytt spillbrett med roboter være klar.
+    - Dersom `Debug Mode = false`, da vil spiller automatisk få utdelt kort og timer vil starte
+    - Dersom `Debug Mode = true`, se [Debug Mode](../wiki/Debug_Mode) for hva man eventuelt kan gjøre videre.
+-   Etter du har startet første spill
+    -   La spillet utfører en halv runde
+    -   Trykk <kbd>M</kbd> for å åpne menyen
+    -   Trykk `Start New Game` for å starte et nytt spill
+    -   Trykk `Yes` for avslutte aktivt spill
+    -   Trykk nok en gang på `Start New Game
+
+### General tests 
+-   Set [Debug Mode](../wiki/Debug_Mode) to either true or false
 -   When the game has started, verify that pressing <kbd>ESC</kbd> quits the game.
 
 #### Menu tests
