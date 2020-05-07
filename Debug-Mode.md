@@ -14,10 +14,10 @@ Det er et par ting som er annerledes når Debug Mode blir kjørt
 For å starte en runde manuelt trykker man på <kbd>ENTER</kbd>. Dette vil dele ut programkort og starte timer. Spillet kjører da som ellers ville gjort fram til alle handlinger i runden er utført. 
 
 ## Manuelt bevege robot
--   Forward: <kbd>&#8593;</kbd>
--   Backward: <kbd>&#8595;</kbd>
--   Turn left: <kbd>&#8592;</kbd>
--   Turn right: <kbd>&#8594;</kbd>
+-   Framover: <kbd>&#8593;</kbd> eller <kbd>W</kbd>
+-   Bakover: <kbd>&#8595;</kbd> eller <kbd>S</kbd>
+-   Roter til venstre: <kbd>&#8592;</kbd> eller <kbd>A</kbd>
+-   Roter til høyre: <kbd>&#8594;</kbd> eller <kbd>D</kbd>
 
 ##### Combat
 -   Fire your laser: <kbd>F</kbd>
