@@ -46,7 +46,7 @@ Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` elle
     -   **3.4 Verifiser at du får svaralternativ til foregående spørsmål, `Yes` og `No`**
     -   Trykk `Yes` for avslutte aktivt spill
     -   Trykk nok en gang på `Start New Game`. 
-        - **3.5 Verifiser at da skal et nytt spill starte**
+        - **3.5 Verifiser at et nytt spill starter**
         - Trykk <kbd>ENTER</kbd> for å dele ut kort
         - Velg noen kort og trykk OK
         - **3.6 Verifiser at hele runden spiller med alle 5 faser**
@@ -55,20 +55,45 @@ Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` elle
 
 ### 4. Bytt kart
 Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` eller `false`
+- Når du er i menyen første gang du starter applikasjonen
+    - Trykk `Change Map`
+    - **4.1 Verifiser at du blir brakt til en meny som lar deg velge kart**
+    - Bruk musepeker til å klikke på symbolene for å bla igjennom kart
+    - For hvert kart:
+        - Trykk `Pick This Map`
+        - **4.2 Verifiser at du havner tilbake til menyen**
+        - Trykk `Start New Game`
+        - **4.3 Verifiser at et nytt spill starter, med et kartet du valgte**
+        - Trykk <kbd>M</kbd> for å åpne menyen
+        - Trykk `Change Map` for å komme tilbake til hvor du endrer kart
+        - Fortsett samme syklus til alle kart er testet.
+        
+***
 
+### 5. Lydtester
+Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` eller `false`
+- Når du er i menyen
+    - Trykk `Play a song`
+    - **5.1 Verifiser at en sang starer å spille**
+- Start et spill med kart og roboter
+    - **5.2 Verifiser at robotene lager lyd når de beveger seg
+    - **5.3 Verifiser at laserene lager lyd når de avfyres
+    - Legg merke til volum av lydeffekter når roboter beveger og skyter seg. 
+    - Åpne menyen
+    - Endre på "slider" for volum ved å dra kråken fram eller tilbake
+    - Trykk `Continue` for å gå tilbake til spillet
+    - **5.4 Verifiser at volumet endret seg i henhold til hvordan du endret volumslider**
 
+***
 
-#### Menu tests
-
--   Use cursor to click "Change Map" in the Menu, verify that "change map"-section is visible
--   Use cursor to click on arrows to look at different maps. Verify that visible map changes
--   In "Change map", decide a map, use cursor to click "Pick this map", and start the game. Verify that the selected map is used for the new game
-
-#### Sound tests
--   In menu, press "Play a song", verify that a song plays
--   In menu, change volume, verify that game volume changes depending on your choice
--   Fire laser, verify laser sound
--   Move robots, verify movement sound
+### 6. Test valgfri instillinger
+Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` eller `false`
+- Start et spill med kart og roboter
+    - Spill en runde og legg merke til:
+        - Hvor raskt spillet oppdaterer robotene
+        - Hvor raskt lasere reiser over brettet
+    - Åpne menyen
+    - 
 
 #### Optional settings tests
 -   Change "Game Speed", verify that a round is played faster or slower, depending on your choice.
