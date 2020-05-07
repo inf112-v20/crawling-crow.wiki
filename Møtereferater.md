@@ -164,6 +164,7 @@ _Alle tilstede_
 - Presentasjon
 
 # Torsdag 07.05.20 - uke 19
+_Sol ikke tilstede, resten tilstede_
 - Oppdaterte javadoc
 - Oppdaterte readme og lagde nye sider på wiki
 - Hjalp hverandre med forskjellige ting som vi jobbet
