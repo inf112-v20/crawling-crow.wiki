@@ -135,70 +135,116 @@ Det anbefales å sette [Debug Mode](../wiki/Debug_Mode) til `true`
 
 ***
 
-### 10. Gå utenfor spillbrettet
+### 10 Reparasjonfelt (archive)
 Det anbefales å sette [Debug Mode](../wiki/Debug_Mode) til `true`
-- Prøv å flytt roboten utenfor kartet.
-    - Sørg så for at cleanup blir kjørt. Se [Debug Mode](../wiki/Debug_Mode) hvis dette er uklart. 
-    - **10.1 Verifiser at en melding kom på skjermen over kartet om at roboten var ødelagt**
-    - **10.2 Verifiser at roboten kommer tilbake på kartet (til archive)**
-    - **10.3 Verifiser at en reboot ble brukt**
-    - Gå utenfor brettet til alle reboot er brukt opp
-    - Gå så utenfor brettet en gang til
-    - **10.4 Verifiser at spillet stopper**
-    - **10.5 Verifiser at en melding sier at du tapte spillet**
-    - **10.6 Verifiser at muligheter dukker opp: Symboler for å `restarte` eller `avslutte`** 
-    - Trykk på symbolet for `restart`
-    - **10.7 Verifiser at et nytt spill starter**
-    - Tap spillet nok en gang
-    - Trykk på symbolet for `avslutt`
-    - **10.8 Verifiser at du blir returnet til menyen**
-    - **10.9 Verifiser at det ikke er mulig å trykke `Continue`**
+- Sørg for at roboten din tar skade
+- Flytt robot på et reparasjonsfelt
+- Sørg for at cleanup blir kjørt
+- **10.1 Verifiser at reparasjonsfeltet får en farget firkant rundet seg. Dette representerer archive marker**
+- **10.2 Verifiser at roboten får ett helsepoeng tilbake**
+- Sørg for at roboten din blir ødelagt, uten å besøke andre flag eller reparasjonsfelt
+- Sørg for at cleanup blir kjørt
+- **10.3 Verifiser at roboten kommer tilbake på reparasjonsfeltet**
 
 ***
 
-### 11. La en robot skubbe andre roboter
+### 11 Flag (archive)
 Det anbefales å sette [Debug Mode](../wiki/Debug_Mode) til `true`
 - Start et nytt spill
-    - Bruk egen robot til å flytte andre roboter
-    - **11.1 Verifiser at din robot kan flytte andre roboter**
-    - Spill noen runder, bruk gjerne skubbing til å posisjonere roboter
-    - **11.2 Verifiser at andre roboter kan flytte hverandre, også din robot**
-    - Finn et strekk uten vegger. 
-    - Still opp flere roboter på rad
-    - Prøv å skubbe alle disse robotene samtidig
-    - **11.3 Verifiser at det er mulig å skubbe flere roboter samtidig**
-    - Prøv å skubbe en robot inn i en vegg
-    - **11.4 Verifiser at roboter ikke kan skubbes inn i en vegg**
-    - **11.5 Verifiser at det er mulig å skubbe roboter utenfor kartet**
-    - Sørg for at en cleanup blir kjørt. Se [Debug Mode](../wiki/Debug_Mode) hvis dette er uklart. 
-    - **11.6 Verifiser at roboter som ble slubbet utenfor kommer tilbake på archive marker**
-    - Skubbe samme robot utenfor kartet 4 ganger
-    - **11.7 Verifiser at roboten ikke kommer tilbake når cleanup blir kjørt**
+- Sørg for at roboten din tar skade
+- Flytt robot på et flag som _ikke_ er nr 1. 
+- Sørg for at cleanup blir kjørt
+- **11.1 Verifiser at flagget får en farget firkant rundet seg. Dette representerer archive marker**
+- **11.2 Verifiser at leaderboardet _ikke_ blir oppdatert med et flaggbesøk, da dette ikke er flagg nr 1**
+- **11.3 Verifiser at roboten får ett helsepoeng tilbake**
+- Sørg for at roboten din blir ødelagt, uten å besøke andre flag eller reparasjonsfelt
+- Sørg for at cleanup blir kjørt
+- **11.4 Verifiser at roboten kommer tilbake på flagget**
+- Sørg for at roboten din tar skade
+- Flytt roboten over på flag 1.
+- Sørg for at cleanup blir kjørt
+- **11.5 Verifiser at flagget får en farget firkant rundet seg. Dette representerer archive marker**
+- **11.6 Verifiser at leaderboardet blir oppdatert med et flaggbesøk, da dette ikke er flagg nr 1**
+- **11.7 Verifiser at roboten får ett helsepoeng tilbake**
+- Sørg for at roboten din blir ødelagt, uten å besøke andre flag eller reparasjonsfelt
+- Sørg for at cleanup blir kjørt
+- **11.8 Verifiser at roboten kommer tilbake på flagget**
 
 ***
 
-### 12. Laser montert på vegg/stasjonær laser
+### 12. Gå utenfor spillbrettet
+Det anbefales å sette [Debug Mode](../wiki/Debug_Mode) til `true`
+- Prøv å flytt roboten utenfor kartet.
+- Sørg så for at cleanup blir kjørt. Se [Debug Mode](../wiki/Debug_Mode) hvis dette er uklart. 
+- **12.1 Verifiser at en melding kom på skjermen over kartet om at roboten var ødelagt**
+- **12.2 Verifiser at roboten kommer tilbake på kartet (til archive)**
+- **12.3 Verifiser at en reboot ble brukt**
+
+***
+
+### 13. Tap spillet ved å ødelegge robot
+Det anbefales å sette [Debug Mode](../wiki/Debug_Mode) til `true`
+- Gå utenfor brettet til alle reboot er brukt opp
+- Gå så utenfor brettet en gang til
+- **13.1 Verifiser at spillet stopper**
+- **13.2 Verifiser at en melding sier at du tapte spillet**
+- **13.3 Verifiser at muligheter dukker opp: Symboler for å `restarte` eller `avslutte`** 
+- Trykk på symbolet for `restart`
+- **13.4 Verifiser at et nytt spill starter**
+- Tap spillet nok en gang
+- Trykk på symbolet for `avslutt`
+- **13.5 Verifiser at du blir returnet til menyen**
+- **13.6 Verifiser at det nå ikke er mulig å trykke `Continue`**
+
+***
+
+### 14. La en robot skubbe andre roboter
+Det anbefales å sette [Debug Mode](../wiki/Debug_Mode) til `true`
+- Start et nytt spill
+- Bruk egen robot til å flytte andre roboter
+- **14.1 Verifiser at din robot kan flytte andre roboter**
+- Spill noen runder, bruk gjerne skubbing til å posisjonere roboter
+- **14.2 Verifiser at andre roboter kan flytte hverandre, også din robot**
+- Finn et strekk uten vegger. 
+- Still opp flere roboter på rad
+- Prøv å skubbe alle disse robotene samtidig
+- **14.3 Verifiser at det er mulig å skubbe flere roboter samtidig**
+- Prøv å skubbe en robot inn i en vegg
+- **14.4 Verifiser at roboter ikke kan skubbes inn i en vegg**
+- **14.5 Verifiser at det er mulig å skubbe roboter utenfor kartet**
+- Sørg for at en cleanup blir kjørt. Se [Debug Mode](../wiki/Debug_Mode) hvis dette er uklart. 
+- **14.6 Verifiser at roboter som ble slubbet utenfor kommer tilbake på archive marker**
+- Skubbe samme robot utenfor kartet 4 ganger
+- **14.7 Verifiser at roboten ikke kommer tilbake når cleanup blir kjørt**
+- Skubbe en annen robot på et flag
+- **14.8 Verifiser at leaderboard blir oppdatert med flaggbesøk for roboten som ble skubbet**
+
+***
+
+### 15. Laser montert på vegg/stasjonær laser
 Det anbefales å sette [Debug Mode](../wiki/Debug_Mode) til `true`
 - Prøv å bevege robot inn i en laser montert på vegg
-- **12.1 Verifiser at laser (visuelt) stopper på robot som blokkerer laseren**
+- **15.1 Verifiser at laser (visuelt) stopper på robot som blokkerer laseren**
 - Beveg roboten ut av laseren
-- **12.2 Verifiser at laseren går tilbake til normal**
+- **15.2 Verifiser at laseren går tilbake til normal**
 - Bruk en robot til å blokkere en laser
 - Plasser en annen robot slik at laser ville truffet den, dersom ikke en annen robot hadde blokkert
 - Kjør minst én fast og en cleanup mens robotene er plassert slik. Se [Debug Mode](../wiki/Debug_Mode) om det er uklart hvordan.
 - Vent et par sekunder for å være sikker på at cleanup får kjørt.
-- **12.3 Verifiser at det er bare roboten som blokkerer laseren som tar skade** 
-- **12.4 Verifiser at den stasjonære laseren ikke skyter igjennom noen vegg**
+- **15.3 Verifiser at det er bare roboten som blokkerer laseren som tar skade** 
+- **15.4 Verifiser at den stasjonære laseren ikke skyter igjennom noen vegg**
 
 ***
 
-### 13. Laser avfyrt av robot
+### 16. Laser avfyrt av robot
 Det anbefales å sette [Debug Mode](../wiki/Debug_Mode) til `true`
 - Prøv å skyte laser i alle fire retninger ut av kartet
-- **13.1 Verifiser at ikke laseren forsvinner ut av kartet. 
-- **13.2 Verifiser at laser ikke skyter igjennom vegger
-- **13.3 Verifiser at laser stopper i roboter
-- **13.4 Verifiser at lasere som skytes i kryss viser begge lasere hele tiden
+- **16.1 Verifiser at ikke laseren forsvinner ut av kartet**
+- **16.2 Verifiser at laser ikke skyter igjennom vegger**
+- **16.3 Verifiser at laser stopper i roboter**
+- **16.4 Verifiser at lasere som skytes i kryss viser begge lasere hele tiden**
+
+***
 
 
 
@@ -206,8 +252,6 @@ Det anbefales å sette [Debug Mode](../wiki/Debug_Mode) til `true`
 
 
 
--   Check that you can push another `Robot` onto flags and force check flag positions, <kbd>SPACE</kbd>. The `Robot` 
-should now have updated its number of visited flags.
 
 #### Robot's Texture changes
 -   Push other `Robot`s ontop of _flags_ to see if their texture changes.
@@ -217,15 +261,7 @@ should now have updated its number of visited flags.
 
 
 
-#### Rebooting and archive marker test
--   When a `Robot` is destroyed, it should reboot to `archiveMarker`.
--   When a `Robot` have rebooted 3 times, it should be not able to reboot again. i.e. The robot must be destroyed four 
-times for it to be out of the game.
 
-#### Flags and winner tests
--   Move `Robot` to **flag 1**, press <kbd>SPACE</kbd>, check console print `A flag has been visited` appears.
-    -   Continue for the other flags in ascending order, pressing <kbd>SPACE</kbd> on each visist. 
-    -   When all flags has been visited as explained above, the console should write a sentence telling you have visisted all flags.
 
 #### Conveyor belt tests
 -   For each direction
