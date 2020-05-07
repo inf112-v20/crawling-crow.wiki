@@ -162,3 +162,8 @@ _Alle tilstede_
 
 # Tirsdag 05.05.20 - uke 19
 - Presentasjon
+
+# Torsdag 07.05.20 - uke 19
+- Oppdaterte javadoc
+- Oppdaterte readme og lagde nye sider på wiki
+- Hjalp hverandre med forskjellige ting som vi jobbet
