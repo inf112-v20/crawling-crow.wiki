@@ -169,3 +169,11 @@ _Sol ikke tilstede, resten tilstede_
 - Oppdaterte readme og lagde nye sider på wiki
 - Hjalp hverandre med forskjellige ting som vi jobbet med
 - Jobbet hver for oss med ting
+
+# Fredag 08.05.20 - uke 19
+_Alle tilstede_
+- Gikk gjennom project board
+- Alle får hver sin del av manuelle tester å kjøre
+- Fikset en del bugs, kjørte manuelle tester
+- Fjernet ubrukt kode, kjørte manuelle tester
+- Merget cleanup og develop, kjørte manuelle tester
