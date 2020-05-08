@@ -350,26 +350,26 @@ Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` elle
 
 *** 
 
-### 24. Ledertavle
+### 23. Ledertavle
 Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` eller `false`
 - Sørg for at roboten beveger seg over ruter med flag
 - Sørg for at en fase kjører når roboten er i en rute med flagg
 - Sørg for at cleanup blir kjørt etter hvert flag besøk
-- **24.1 Verifiser at ledertavlen ikke oppdaterer seg dersom en robot besøker flag i feil rekkefølge**
-- **24.2 Verifiser at ledertavlen oppdaterer seg dersom en robot besøker flag i korrekt rekkefølge**
+- **23.1 Verifiser at ledertavlen ikke oppdaterer seg dersom en robot besøker flag i feil rekkefølge**
+- **23.2 Verifiser at ledertavlen oppdaterer seg dersom en robot besøker flag i korrekt rekkefølge**
 
-### 25. Vinne spillet
+### 24. Vinne spillet
 Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` eller `false`
 - La en robot besøke alle flag i korrekt rekkefølge
 - Sørg for at en fase blir kjørt hver gang roboten står i en rute med flagg
-- **25.1 Verifiser at spillbrettet stopper opp**
-- **25.2 Verifiser at det viser en melding av hvilke robot som vant**
+- **24.1 Verifiser at spillbrettet stopper opp**
+- **24.2 Verifiser at det viser en melding av hvilke robot som vant**
 - Dersom roboten som var din egen:
-    - **25.3 Verifiser at "fyrverkeri" blir fyrt av over spillbrettet**
-- **25.3 Verifiser at muligheter dukker opp: Symboler for å `restarte` eller `avslutte`** 
+    - **24.3 Verifiser at "fyrverkeri" blir fyrt av over spillbrettet**
+- **24.3 Verifiser at muligheter dukker opp: Symboler for å `restarte` eller `avslutte`** 
 - Trykk på symbolet for `restart`
-- **25.4 Verifiser at et nytt spill starter**
+- **24.4 Verifiser at et nytt spill starter**
 - Vinn spillet nok en gang
 - Trykk på symbolet for `avslutt`
-- **25.5 Verifiser at du blir returnet til menyen**
-- **25.6 Verifiser at det nå ikke er mulig å trykke `Continue`**
+- **24.5 Verifiser at du blir returnet til menyen**
+- **24.6 Verifiser at det nå ikke er mulig å trykke `Continue`**
