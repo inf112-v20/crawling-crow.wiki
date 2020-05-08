@@ -191,11 +191,11 @@ Det anbefales å sette [Debug Mode](../wiki/Debug-Mode) til `true`
 - Gå så utenfor brettet en gang til
 - **13.1 Verifiser at spillet stopper**
 - **13.2 Verifiser at en melding sier at du tapte spillet**
-- **13.3 Verifiser at muligheter dukker opp: Symboler for å `restarte` eller `avslutte`** 
-- Trykk på symbolet for `restart`
+- **13.3 Verifiser at knapper dukker opp: ![restart-button-small](https://user-images.githubusercontent.com/5453010/81398170-fdbd9180-9128-11ea-8f23-85b875a0d0cb.png) og ![exit-button-small](https://user-images.githubusercontent.com/5453010/81398172-fe562800-9128-11ea-9d59-be372a0d8b05.png)** 
+- Trykk på symbolet for ![restart-button-small](https://user-images.githubusercontent.com/5453010/81398170-fdbd9180-9128-11ea-8f23-85b875a0d0cb.png)
 - **13.4 Verifiser at et nytt spill starter**
 - Tap spillet nok en gang
-- Trykk på symbolet for `avslutt`
+- Trykk på symbolet for ![exit-button-small](https://user-images.githubusercontent.com/5453010/81398172-fe562800-9128-11ea-9d59-be372a0d8b05.png)
 - **13.5 Verifiser at du blir returnet til menyen**
 - **13.6 Verifiser at det nå ikke er mulig å trykke `Continue`**
 
@@ -376,9 +376,9 @@ Dette kan testes med [Debug Mode](../wiki/Debug-Mode) satt til enten `true` elle
 - Dersom roboten som var din egen:
     - **24.3 Verifiser at "fyrverkeri" blir fyrt av over spillbrettet**
 - **24.3 Verifiser at muligheter dukker opp: Symboler for å `restarte` eller `avslutte`** 
-- Trykk på symbolet for `restart`
+- Trykk på ![restart-button-small](https://user-images.githubusercontent.com/5453010/81398170-fdbd9180-9128-11ea-8f23-85b875a0d0cb.png) for å restarte
 - **24.4 Verifiser at et nytt spill starter**
 - Vinn spillet nok en gang
-- Trykk på symbolet for `avslutt`
+- Trykk på ![exit-button-small](https://user-images.githubusercontent.com/5453010/81398172-fe562800-9128-11ea-9d59-be372a0d8b05.png)
 - **24.5 Verifiser at du blir returnet til menyen**
 - **24.6 Verifiser at det nå ikke er mulig å trykke `Continue`**
