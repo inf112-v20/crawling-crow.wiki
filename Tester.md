@@ -2,12 +2,12 @@
 Alle våre automatiske tester kan bli funnet i: [../src/test/java/roborally](../tree/master/src/test/java/roborally).
 
 # Manuelle tester
-Testene er nummerert. For en forståelse for hvordan man kan sørge for at "faser", "runder" eller "cleanup" blir kjørt. Se [Debug Mode](../wiki/Debug_Mode).
+Testene er nummerert. For en forståelse for hvordan man kan sørge for at "faser", "runder" eller "cleanup" blir kjørt. Se [Debug Mode](../wiki/Debug-Mode).
 
 ***
 
 ### 1. Avslutt spillet
-Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` eller `false`
+Dette kan testes med [Debug Mode](../wiki/Debug-Mode) satt til enten `true` eller `false`
 - Gå inn i menyen til spillet
 - Trykk `Exit Game` med musepekeren. 
 - **1.1 Verifiser at spillet avsluttes**
@@ -17,7 +17,7 @@ Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` elle
 ***
 
 ### 2. Åpne menyen etter spillet har startet
-Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` eller `false`
+Dette kan testes med [Debug Mode](../wiki/Debug-Mode) satt til enten `true` eller `false`
 - Når du er i selve spillet og _timeren teller ned_
 - Trykk <kbd>M</kbd> for å åpne menyen. 
 - **2.1 Verifiser at menyen åpnes**
@@ -33,13 +33,13 @@ Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` elle
 ***
 
 ### 3. Start et nytt spill
-Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` eller `false`
+Dette kan testes med [Debug Mode](../wiki/Debug-Mode) satt til enten `true` eller `false`
 - Når du ser menyen første gang, trykk 'Start New Game'. 
 - **3.1 Verifiser at et nytt spillbrett med roboter er klar**
 - Dersom `Debug Mode = false`
     - **3.2 Verifiser at spiller automatisk få utdelt kort og timer starter**
 - Dersom `Debug Mode = true`
-    - Da skjer ikke så mye mer. Se ev. [Debug Mode](../wiki/Debug_Mode)
+    - Da skjer ikke så mye mer. Se ev. [Debug Mode](../wiki/Debug-Mode)
 - Etter du har startet første spill
 - La spillet utfører en halv runde
 - Trykk <kbd>M</kbd> for å åpne menyen
@@ -73,7 +73,7 @@ Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` elle
 ***
 
 ### 5. Lydtester
-Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` eller `false`
+Dette kan testes med [Debug Mode](../wiki/Debug-Mode) satt til enten `true` eller `false`
 - Når du er i menyen
 - Trykk `Play a song`
 - **5.1 Verifiser at en sang starer å spille**
@@ -89,7 +89,7 @@ Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` elle
 ***
 
 ### 6. Spillhastighet
-Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` eller `false`
+Dette kan testes med [Debug Mode](../wiki/Debug-Mode) satt til enten `true` eller `false`
 - Start et spill med kart og roboter
 - Spill en runde og legg merke til:
     - Hvor raskt spillet oppdaterer robotene
@@ -106,7 +106,7 @@ Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` elle
 ***
 
 ### 7. Endre navn
-Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` eller `false`
+Dette kan testes med [Debug Mode](../wiki/Debug-Mode) satt til enten `true` eller `false`
 - Gå til spillets meny 
 - Trykk i tekstboksen hvor det står `Change name`
 - Skriv inn et valgfritt navn
@@ -124,22 +124,22 @@ Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` elle
 ***
 
 ### 8. Bevege roboten med tastaturet
-Dette kan **bare** testes med [Debug Mode](../wiki/Debug_Mode) satt til `true`
+Dette kan **bare** testes med [Debug Mode](../wiki/Debug-Mode) satt til `true`
 - Start et nytt spill
-- **8.1 Verifiser at roboten beveger seg etter piltastene, som beskrevet i [Debug Mode](../wiki/Debug_Mode)**
-- **8.2 Verifiser at roboten beveger seg etter WASD, som beskrevet i [Debug Mode](../wiki/Debug_Mode)**
+- **8.1 Verifiser at roboten beveger seg etter piltastene, som beskrevet i [Debug Mode](../wiki/Debug-Mode)**
+- **8.2 Verifiser at roboten beveger seg etter WASD, som beskrevet i [Debug Mode](../wiki/Debug-Mode)**
 
 ***
 
 ### 9. Kollisjon med vegger
-Det anbefales å sette [Debug Mode](../wiki/Debug_Mode) til `true`
+Det anbefales å sette [Debug Mode](../wiki/Debug-Mode) til `true`
 - Prøv å flytt roboten inn i en alle ulike vegger
 - **9.1 Verifiser at roboten din ikke kan gå igjennom vegger**
 
 ***
 
 ### 10 Reparasjonfelt (archive)
-Det anbefales å sette [Debug Mode](../wiki/Debug_Mode) til `true`
+Det anbefales å sette [Debug Mode](../wiki/Debug-Mode) til `true`
 - Sørg for at roboten din tar skade
 - Flytt robot på et reparasjonsfelt
 - Sørg for at cleanup blir kjørt
@@ -152,7 +152,7 @@ Det anbefales å sette [Debug Mode](../wiki/Debug_Mode) til `true`
 ***
 
 ### 11 Flag (archive)
-Det anbefales å sette [Debug Mode](../wiki/Debug_Mode) til `true`
+Det anbefales å sette [Debug Mode](../wiki/Debug-Mode) til `true`
 - Start et nytt spill
 - Sørg for at roboten din tar skade
 - Flytt robot på et flag som _ikke_ er nr 1. 
@@ -176,9 +176,9 @@ Det anbefales å sette [Debug Mode](../wiki/Debug_Mode) til `true`
 ***
 
 ### 12. Gå utenfor spillbrettet
-Det anbefales å sette [Debug Mode](../wiki/Debug_Mode) til `true`
+Det anbefales å sette [Debug Mode](../wiki/Debug-Mode) til `true`
 - Prøv å flytt roboten utenfor kartet.
-- Sørg så for at cleanup blir kjørt. Se [Debug Mode](../wiki/Debug_Mode) hvis dette er uklart. 
+- Sørg så for at cleanup blir kjørt. Se [Debug Mode](../wiki/Debug-Mode) hvis dette er uklart. 
 - **12.1 Verifiser at en melding kom på skjermen over kartet om at roboten var ødelagt**
 - **12.2 Verifiser at roboten kommer tilbake på kartet (til archive)**
 - **12.3 Verifiser at en reboot ble brukt**
@@ -186,7 +186,7 @@ Det anbefales å sette [Debug Mode](../wiki/Debug_Mode) til `true`
 ***
 
 ### 13. Tap spillet ved å ødelegge robot
-Det anbefales å sette [Debug Mode](../wiki/Debug_Mode) til `true`
+Det anbefales å sette [Debug Mode](../wiki/Debug-Mode) til `true`
 - Gå utenfor brettet til alle reboot er brukt opp
 - Gå så utenfor brettet en gang til
 - **13.1 Verifiser at spillet stopper**
@@ -202,7 +202,7 @@ Det anbefales å sette [Debug Mode](../wiki/Debug_Mode) til `true`
 ***
 
 ### 14. La en robot skubbe andre roboter
-Det anbefales å sette [Debug Mode](../wiki/Debug_Mode) til `true`
+Det anbefales å sette [Debug Mode](../wiki/Debug-Mode) til `true`
 - Start et nytt spill
 - Bruk egen robot til å flytte andre roboter
 - **14.1 Verifiser at din robot kan flytte andre roboter**
@@ -215,7 +215,7 @@ Det anbefales å sette [Debug Mode](../wiki/Debug_Mode) til `true`
 - Prøv å skubbe en robot inn i en vegg
 - **14.4 Verifiser at roboter ikke kan skubbes inn i en vegg**
 - **14.5 Verifiser at det er mulig å skubbe roboter utenfor kartet**
-- Sørg for at en cleanup blir kjørt. Se [Debug Mode](../wiki/Debug_Mode) hvis dette er uklart. 
+- Sørg for at en cleanup blir kjørt. Se [Debug Mode](../wiki/Debug-Mode) hvis dette er uklart. 
 - **14.6 Verifiser at roboter som ble slubbet utenfor kommer tilbake på archive marker**
 - Skubbe samme robot utenfor kartet 4 ganger
 - **14.7 Verifiser at roboten ikke kommer tilbake når cleanup blir kjørt**
@@ -225,14 +225,14 @@ Det anbefales å sette [Debug Mode](../wiki/Debug_Mode) til `true`
 ***
 
 ### 15. Laser montert på vegg/stasjonær laser
-Det anbefales å sette [Debug Mode](../wiki/Debug_Mode) til `true`
+Det anbefales å sette [Debug Mode](../wiki/Debug-Mode) til `true`
 - Prøv å bevege robot inn i en laser montert på vegg
 - **15.1 Verifiser at laser (visuelt) stopper på robot som blokkerer laseren**
 - Beveg roboten ut av laseren
 - **15.2 Verifiser at laseren går tilbake til normal**
 - Bruk en robot til å blokkere en laser
 - Plasser en annen robot slik at laser ville truffet den, dersom ikke en annen robot hadde blokkert
-- Kjør minst én fast og en cleanup mens robotene er plassert slik. Se [Debug Mode](../wiki/Debug_Mode) om det er uklart hvordan.
+- Kjør minst én fast og en cleanup mens robotene er plassert slik. Se [Debug Mode](../wiki/Debug-Mode) om det er uklart hvordan.
 - Vent et par sekunder for å være sikker på at cleanup får kjørt.
 - **15.3 Verifiser at det er bare roboten som blokkerer laseren som tar skade** 
 - **15.4 Verifiser at den stasjonære laseren ikke skyter igjennom noen vegg**
@@ -240,7 +240,7 @@ Det anbefales å sette [Debug Mode](../wiki/Debug_Mode) til `true`
 ***
 
 ### 16. Laser avfyrt av robot
-Det anbefales å sette [Debug Mode](../wiki/Debug_Mode) til `true`
+Det anbefales å sette [Debug Mode](../wiki/Debug-Mode) til `true`
 - Prøv å skyte laser i alle fire retninger ut av kartet
 - **16.1 Verifiser at ikke laseren forsvinner ut av kartet**
 - **16.2 Verifiser at laser ikke skyter igjennom vegger**
@@ -250,7 +250,7 @@ Det anbefales å sette [Debug Mode](../wiki/Debug_Mode) til `true`
 ***
 
 ### 17. Endringer i robot tekstur når robot går på flagg
-Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` eller `false`
+Dette kan testes med [Debug Mode](../wiki/Debug-Mode) satt til enten `true` eller `false`
 
 - Plasser din robot på neste flag den skal besøke
 - Sørg for at minst en fase blir kjørt
@@ -262,7 +262,7 @@ Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` elle
 ***
 
 ### 18. Animasjon når robot faller i hullet
-Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` eller `false`
+Dette kan testes med [Debug Mode](../wiki/Debug-Mode) satt til enten `true` eller `false`
 
 - Denne animasjonen kommer bare hvis man havner i hullet ved å spille en fullverdig runde
 - Hvis `Debug Mode = true`
@@ -279,7 +279,7 @@ Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` elle
 ***
 
 ### 19. Samlebånd
-Det anbefales å sette [Debug Mode](../wiki/Debug_Mode) til `true`
+Det anbefales å sette [Debug Mode](../wiki/Debug-Mode) til `true`
 - For alle typer samlebånd som peker i rett linje
    - Plasser roboten på en typen samlebånd
    - Sørg for at en fase kjører
@@ -297,7 +297,7 @@ Det anbefales å sette [Debug Mode](../wiki/Debug_Mode) til `true`
 ***
 
 ### 20. Tannhjul
-Det anbefales å sette [Debug Mode](../wiki/Debug_Mode) til `true`
+Det anbefales å sette [Debug Mode](../wiki/Debug-Mode) til `true`
 - Flytt en robot på et tannhjul som roterer med klokken
 - Sørg for at fase kjører
 - **20.1 Verifiser at roboten roterer med klokken**
@@ -308,7 +308,7 @@ Det anbefales å sette [Debug Mode](../wiki/Debug_Mode) til `true`
 ***
 
 ### 21. Programere robot med kort
-Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` eller `false`
+Dette kan testes med [Debug Mode](../wiki/Debug-Mode) satt til enten `true` eller `false`
 - For å programmere en robot må man få utdelt kort
 - Hvis `Debug Mode = false`
     - Da blir kort delt ut automatisk hver runde
@@ -329,7 +329,7 @@ Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` elle
 ***
 
 ### 22. Antall utdelte kort
-Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` eller `false`
+Dette kan testes med [Debug Mode](../wiki/Debug-Mode) satt til enten `true` eller `false`
 
 > **OBS:** Når dette testes i debug mode er det ikke alle måter som fungerer korrekt. Se [#251](https://github.com/inf112-v20/crawling-crow/issues/251). 
 > 
@@ -360,7 +360,7 @@ Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` elle
 *** 
 
 ### 23. Ledertavle
-Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` eller `false`
+Dette kan testes med [Debug Mode](../wiki/Debug-Mode) satt til enten `true` eller `false`
 - Sørg for at roboten beveger seg over ruter med flag
 - Sørg for at en fase kjører når roboten er i en rute med flagg
 - Sørg for at cleanup blir kjørt etter hvert flag besøk
@@ -368,7 +368,7 @@ Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` elle
 - **23.2 Verifiser at ledertavlen oppdaterer seg dersom en robot besøker flag i korrekt rekkefølge**
 
 ### 24. Vinne spillet
-Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` eller `false`
+Dette kan testes med [Debug Mode](../wiki/Debug-Mode) satt til enten `true` eller `false`
 - La en robot besøke alle flag i korrekt rekkefølge
 - Sørg for at en fase blir kjørt hver gang roboten står i en rute med flagg
 - **24.1 Verifiser at spillbrettet stopper opp**
