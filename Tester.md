@@ -300,10 +300,10 @@ Det anbefales å sette [Debug Mode](../wiki/Debug_Mode) til `true`
 Det anbefales å sette [Debug Mode](../wiki/Debug_Mode) til `true`
 - Flytt en robot på et tannhjul som roterer med klokken
 - Sørg for at fase kjører
-- **20.1 Verifiser at roboten roterer med klokken
+- **20.1 Verifiser at roboten roterer med klokken**
 - Flytt en robot på et tannhjul som roterer mot klokken
 - Sørg for at fase kjører
-- **20.2 Verifiser at roboten roterer mot klokken
+- **20.2 Verifiser at roboten roterer mot klokken**
 
 ***
 
@@ -369,7 +369,7 @@ Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` elle
 - **25.3 Verifiser at muligheter dukker opp: Symboler for å `restarte` eller `avslutte`** 
 - Trykk på symbolet for `restart`
 - **25.4 Verifiser at et nytt spill starter**
-- Tap spillet nok en gang
+- Vinn spillet nok en gang
 - Trykk på symbolet for `avslutt`
 - **25.5 Verifiser at du blir returnet til menyen**
 - **25.6 Verifiser at det nå ikke er mulig å trykke `Continue`**
