@@ -254,10 +254,10 @@ Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` elle
 
 - Plasser din robot på et flag
 - Sørg for at minst en fase blir kjørt
-- **17.1 Verifiser at teksturen på roboten din endrer seg
+- **17.1 Verifiser at teksturen på roboten din endrer seg**
 - Skubb en annen robot på et flag
 - Sørg for at minst en fase blir kjørt
-- **17.2 Verifiser at teksturen på den roboten som er flagget endrer seg
+- **17.2 Verifiser at teksturen på den roboten som er flagget endrer seg**
 
 ***
 
