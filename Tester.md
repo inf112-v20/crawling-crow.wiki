@@ -330,6 +330,15 @@ Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` elle
 
 ### 22. Antall utdelte kort
 Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` eller `false`
+
+> **OBS:** Når dette testes i debug mode er det ikke alle måter som fungerer korrekt. Se [#251](https://github.com/inf112-v20/crawling-crow/issues/251). 
+> 
+> For å manuelt utføre skade på robot: 
+> - Bruk <kbd>T</kbd> for å utføre fase (roboter skyter da laser)
+> - Bruk <kbd>C</kbd> for cleanup slik at registre låses
+> - [Referanse](https://github.com/inf112-v20/crawling-crow/issues/251#issuecomment-625747314)
+
+
 - Sørg for å få utdelt kort med varierende helse
 - **22.1 Verifiser at antall kort som er utdelt/man kan velge i programmeringsfasen stemmer overens med tabellen under**
 - **22.2 Verifiser at antall kort som er låst i registeret stemmer overens med tabellen under**
