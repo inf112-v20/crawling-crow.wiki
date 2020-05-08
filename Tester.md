@@ -252,10 +252,10 @@ Det anbefales å sette [Debug Mode](../wiki/Debug_Mode) til `true`
 ### 17. Endringer i robot tekstur når robot går på flagg
 Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` eller `false`
 
-- Plasser din robot på et flag
+- Plasser din robot på neste flag den skal besøke
 - Sørg for at minst en fase blir kjørt
 - **17.1 Verifiser at teksturen på roboten din endrer seg**
-- Skubb en annen robot på et flag
+- Skubb en annen robot på neste flag den skal besøke
 - Sørg for at minst en fase blir kjørt
 - **17.2 Verifiser at teksturen på den roboten som er flagget endrer seg**
 
