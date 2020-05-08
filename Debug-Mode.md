@@ -17,6 +17,14 @@ Det er et par ting som er annerledes når Debug Mode blir kjørt
 ### Manipulere faser og runder
 Roborally sin "gameloop" er bygget opp av runder. Hver runde igjennomgår 5 faser, etterfulgt av en oppryddning.
 
+> **TIPS**
+> 
+> Den mest brukte og trygge debug strategien er som følger:
+> - Trykk **alltid** på <kbd>C</kbd> for cleanup. Hindrer mange ulovlige tilstander og exceptions.
+> - Bruk piltaster eller WASD for å beveg roboten som ønsket
+> - <kbd>T</kbd> for å tvinge fram en hendelser fra elementene på spillbrettet (etterfulgt av <kbd>C</kbd>)
+> - <kbd>ENTER</kbd> for simulering av full runde
+
 <kbd>ENTER</kbd> **For å starte en runde manuelt**
 - Dette vil dele ut programkort og starte timer. Spillet kjører da som ellers ville gjort fram til alle handlinger i runden er utført. 
 
