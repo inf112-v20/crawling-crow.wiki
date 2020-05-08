@@ -11,8 +11,6 @@ Dette kan testes med [Debug Mode](../wiki/Debug-Mode) satt til enten `true` elle
 - Gå inn i menyen til spillet
 - Trykk `Exit Game` med musepekeren. 
 - **1.1 Verifiser at spillet avsluttes**
-- Når du er i selve spillet, trykk <kbd>ESC</kbd>
-- **1.2 Verifiser at spillet avsluttes**
 
 ***
 
