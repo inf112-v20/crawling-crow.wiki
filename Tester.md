@@ -313,15 +313,18 @@ Dette kan testes med [Debug Mode](../wiki/Debug-Mode) satt til enten `true` elle
 - Hvis `Debug Mode = true`
     - Da må man trykke på <kbd>ENTER</kbd> for å få delt ut kort etter hver runde
 - Sørg for å få delt ut kort
+- Ikke velg noen kort, og la timer gå ut
+- **21.1 Verifiser at du får tildelt 5 kort, selv om du ikke valgte noen**
+- Sørg for å få utdelt kort igjen
 - Bruk musepeker for å velge kort
-- **21.1 Verifiser at rekkefølgen på kortene som er valgt blir indikert på skjermen**
+- **21.2 Verifiser at rekkefølgen på kortene som er valgt blir indikert på skjermen**
 - Bruk musepeker for å trykke på kort som allerede er valgt
-- **21.2 Verifiser at kortene da ikke lenger er markert som valgt**
-- **21.3 Verifiser at man ikke kan godkjenne kortene hvis man har valgt færre en 5 kort**
-- **21.4 Verifiser at det ikke er mulig å velge mer enn 5 kort**
+- **21.3 Verifiser at kortene da ikke lenger er markert som valgt**
+- **21.4 Verifiser at man ikke kan godkjenne kortene hvis man har valgt færre en 5 kort**
+- **21.5 Verifiser at det ikke er mulig å velge mer enn 5 kort**
 - Velg og godkjenn 5 kort
-- **21.5 Verifiser at roboten beveger seg i henhold til kortene som er valgt**
-- **21.6 Verifiser at roboten spiller kortene i korrekt rekkefølge**
+- **21.6 Verifiser at roboten beveger seg i henhold til kortene som er valgt**
+- **21.7 Verifiser at roboten spiller kortene i korrekt rekkefølge**
 - Gjenta dette til alle kort er testet. 
 
 ***
