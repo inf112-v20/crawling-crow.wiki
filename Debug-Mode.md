@@ -4,7 +4,7 @@ For [_generelle kontroller_](../wiki/Hvordan-spille-spillet), se egen wikiside.
 
 ## Starte spillet i Debug Mode
 Debug Mode er ment for utviklere. For å starte spillet i Debug Mode må man inn i kildekoden og utføre følgende endring:
-- Åpne main/java/roborally/utilities/SettingsUtil.java
+- Åpne [main/java/roborally/utilities/SettingsUtil.java](https://github.com/inf112-v20/crawling-crow/blob/master/src/main/java/roborally/utilities/SettingsUtil.java)
 - Endre `DEBUG_MODE` fra `false` til `true`
 
 ## Hva er annerledes i Debug Mode?
