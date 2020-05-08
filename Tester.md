@@ -56,7 +56,7 @@ Dette kan testes med [Debug Mode](../wiki/Debug-Mode) satt til enten `true` elle
 ***
 
 ### 4. Bytt kart
-Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` eller `false`
+Dette kan testes med [Debug Mode](../wiki/Debug-Mode) satt til enten `true` eller `false`
 - Når du er i menyen første gang du starter applikasjonen
 - Trykk `Change Map`
 - **4.1 Verifiser at du blir brakt til en meny som lar deg velge kart**
