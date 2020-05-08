@@ -5,17 +5,19 @@ Explaination of the different user interface elements you can find throughout th
 
 # Main menu
 ## Settings
-Waiting until menu if finalized.
+Here you can change the name of your robot by filling in `Change name`. \
+You can also start a new game, change the map and exit the game. \
+![](https://github.com/inf112-v20/crawling-crow/blob/master/documentation/menu.PNG?raw=true)
+
+
+Chose if you want a song to play and adjust the volume. \
+Adjust the laser speed to normal, fast or fastest. \
+Adjust the game speed to normal, fast or slow. \
+![](https://github.com/inf112-v20/crawling-crow/blob/master/documentation/settings.PNG?raw=true)
+
 
 ## Buttons
 Waiting until menu if finalized.
-
-
-# Game board
-| Tile   | Function |
-| -------- | ---------- |
-| Image | What's its function |
-| Image | What's its function |
 
 
 # Damage tokens and reboots
