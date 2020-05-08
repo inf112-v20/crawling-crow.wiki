@@ -351,5 +351,9 @@ Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` elle
 *** 
 
 
-### 22. Ledertavle
+### 24. Ledertavle
 Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` eller `false`
+- Sørg for at roboten beveger seg over ruter med flag
+- Sørg for at en fase kjører når roboten er i en rute med flagg
+- **24.1 Verifiser at ledertavlen ikke oppdaterer seg dersom en robot besøker flag i feil rekkefølge**
+- **24.2 Verifiser at ledertavlen oppdaterer seg dersom en robot besøker flag i korrekt rekkefølge**
