@@ -167,4 +167,5 @@ _Alle tilstede_
 _Sol ikke tilstede, resten tilstede_
 - Oppdaterte javadoc
 - Oppdaterte readme og lagde nye sider på wiki
-- Hjalp hverandre med forskjellige ting som vi jobbet
+- Hjalp hverandre med forskjellige ting som vi jobbet med
+- Jobbet hver for oss med ting
