@@ -2,7 +2,7 @@
 Alle våre automatiske tester kan bli funnet i: [../src/test/java/roborally](../tree/master/src/test/java/roborally).
 
 # Manuelle tester
-Testene er nummerert.
+Testene er nummerert. For en forståelse for hvordan man kan sørge for at "faser", "runder" eller "cleanup" blir kjørt. Se [Debug Mode](../wiki/Debug_Mode).
 
 ***
 
@@ -350,10 +350,26 @@ Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` elle
 
 *** 
 
-
 ### 24. Ledertavle
 Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` eller `false`
 - Sørg for at roboten beveger seg over ruter med flag
 - Sørg for at en fase kjører når roboten er i en rute med flagg
+- Sørg for at cleanup blir kjørt etter hvert flag besøk
 - **24.1 Verifiser at ledertavlen ikke oppdaterer seg dersom en robot besøker flag i feil rekkefølge**
 - **24.2 Verifiser at ledertavlen oppdaterer seg dersom en robot besøker flag i korrekt rekkefølge**
+
+### 25. Vinne spillet
+Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` eller `false`
+- La en robot besøke alle flag i korrekt rekkefølge
+- Sørg for at en fase blir kjørt hver gang roboten står i en rute med flagg
+- **25.1 Verifiser at spillbrettet stopper opp**
+- **25.2 Verifiser at det viser en melding av hvilke robot som vant**
+- Dersom roboten som var din egen:
+    - **25.3 Verifiser at "fyrverkeri" blir fyrt av over spillbrettet**
+- **25.3 Verifiser at muligheter dukker opp: Symboler for å `restarte` eller `avslutte`** 
+- Trykk på symbolet for `restart`
+- **25.4 Verifiser at et nytt spill starter**
+- Tap spillet nok en gang
+- Trykk på symbolet for `avslutt`
+- **25.5 Verifiser at du blir returnet til menyen**
+- **25.6 Verifiser at det nå ikke er mulig å trykke `Continue`**
