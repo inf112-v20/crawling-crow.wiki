@@ -280,54 +280,59 @@ Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` elle
 
 ### 19. Samlebånd
 Det anbefales å sette [Debug Mode](../wiki/Debug_Mode) til `true`
-
--   For each direction
-    -   For both `Normal conveyor belt` and `Express conveoyer bolt` 
-        -   Move a `Robot` onto on a `conveyor belt`, facing that direction
-        -   Press <kbd>T</kbd> to force one round (with one single phase)
-        -   Verify that the `conveyor belt` moves the `robot` in its direction
--   For each possible turn
-    -   For both `Normal conveyor belt` and `Express conveoyer bolt` 
-        -   Move a `Robot` onto on a `conveyor belt`, _next-to and before_ the turn we want to test.
-        -   Press <kbd>T</kbd> to force one round (with one single phase)
-        -   Verify that the `conveyor belt` moves the `Robot` onto the turn, and rotates the `Robot` 90 degrees in the 
-        direction of the turn
--   For each possible turn
-    -   For both `Normal conveyor belt` and `Express conveoyer bolt` 
-        -   Move a `Robot` onto on a `conveyor belt`, _onto_ the turn we want to test
-        -   Press <kbd>T</kbd> to force one round (with one single phase)
-        -   Verify that the `conveyor belt` moves the `Robot` to next conveyor belt, but does _not_ rotates the `Robot`.
+- For alle typer samlebånd som peker i rett linje
+   - Plasser roboten på en typen samlebånd
+   - Sørg for at en fase kjører
+   - **19.1 Verifiser at samlebåndet flytter roboten i retningen som samlebåndet peker**
+- For alle typer samlebånd som har en sving
+   - Plasser roboten på et samlebånd før svingen, men som også peker mot svingen
+   - Sørg for at en fase kjører
+   - **19.2 Verifiser at roboten blir flyttet fram til svingen og rotert i den retningen som svingen antyder**
+   - Plasser robten i svingen
+   - Sørg for at en fase kjører
+   - **19.3 Verifiser at robten blir flyttet vekk fra svingen uten å rotere**
+- **19.4 Verifiser at ekspress-samlebånd flytter roboten 2 ruter**
+- **19.5 Verifiser at normale samlebånd flytter roboten 1 rute**
 
 ***
 
 ### 20. Tannhjul
 Det anbefales å sette [Debug Mode](../wiki/Debug_Mode) til `true`
-
--   Move a `Robot` onto on a `Clockwise turning cog`
-    -   Press <kbd>T</kbd> to force one round (with one single phase)
-    -   Verify that the cog rotates the robot clockwise
--   Move a `Robot` onto on a `Counter-clockwise turning cog`
-    -   Press <kbd>T</kbd> to force one round (with one single phase)
-    -   Verify that the cog rotates the robot counter-clockwise
+- Flytt en robot på et tannhjul som roterer med klokken
+- Sørg for at fase kjører
+- **20.1 Verifiser at roboten roterer med klokken
+- Flytt en robot på et tannhjul som roterer mot klokken
+- Sørg for at fase kjører
+- **20.2 Verifiser at roboten roterer mot klokken
 
 ***
 
 ### 21. Programere robot med kort
 Dette kan testes med [Debug Mode](../wiki/Debug_Mode) satt til enten `true` eller `false`
+- For å programmere en robot må man få utdelt kort
+- Hvis `Debug Mode = false`
+    - Da blir kort delt ut automatisk hver runde
+- Hvis `Debug Mode = true`
+    - Da må man trykke på <kbd>ENTER</kbd> for å få delt ut kort etter hver runde
+- Sørg for å få delt ut kort
+- Bruk musepeker for å velge kort
+- **21.1 Verifiser at rekkefølgen på kortene som er valgt blir indikert på skjermen**
+- Bruk musepeker for å trykke på kort som allerede er valgt
+- **22.2 Verifiser at kortene da ikke lenger er markert som valgt**
+- **22.3 Verifiser at man ikke kan godkjenne kortene hvis man har valgt færre en 5 kort**
+- **22.4 Verifiser at det ikke er mulig å velge mer enn 5 kort**
+- Velg og godkjenn 5 kort
+- **22.5 Verifiser at roboten beveger seg i henhold til kortene som er valgt**
+- **22.6 Verifiser at roboten spiller kortene i korrekt rekkefølge**
+- Gjenta dette til alle kort er testet. 
 
--   Press <kbd>ENTER</kbd> to verify that the `programming cards` becomes visible on the screen
--   Using the cursor, press a `programming card` and verify a visual indication for the cards position in the register
--   Try to select six `programming cards` and verify that this is not possible
--   Press "Done" to trigger the next round to play
-    -   Do this test for several rounds, such that all cards are tested.
-        -   Move 1
-        -   Move 2
-        -   Move 3
-        -   Rotate Left
-        -   Rotate Right
-        -   U-Turn
-        -   Move backwards 1 
-    -   Verify that your robot moves and rotates according to the cards you selected, in order.
+***
+
+### 23. Antall utdelte kort
+- Sørg for å få utdelt kort med varierende helse
+- **23.1 Verifiser at antall kort som er utdelt/man kan velge i programmeringsfasen stemmer overens med tabellen under**
+
+
     -   Verify that the number of cards on your hand is dependant on your robots health.
     -   Verify that can only play a number of cards equal to the minimum of (5, 9-number of damage tokens)
 
